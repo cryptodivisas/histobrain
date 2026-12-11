@@ -2,6 +2,7 @@
 title: Ulysses S. Grant
 era: 1822–1885
 summary: Union general and 18th U.S. president whose Civil War leadership helped preserve the United States and shape Reconstruction.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Grant first served in the Mexican-American War, where he gained battlefield expe
 ## Presidency and Legacy
 
 Grant served as president from 1869 to 1877. His administration strongly supported the rights of formerly enslaved people and used federal power to combat white supremacist violence, including the Ku Klux Klan. However, his presidency was also damaged by corruption scandals involving some associates, even though Grant himself was generally seen as personally honest. Historians today view him more favorably than they once did, especially for his role in preserving the Union and defending Black citizenship during Reconstruction.
+
+## Why a constitutional guarantee needed enforcement
+
+The Fifteenth Amendment barred racial discrimination in voting, but a written guarantee could not by itself protect someone facing intimidation at the polls. Under Grant, the Enforcement Acts of 1870 and 1871 expanded federal authority to investigate and prosecute interference. The sequence illustrates the difference between recognizing a right and providing a practical way to defend it. [National Park Service on the Enforcement Acts](https://www.nps.gov/articles/000/protecting-life-and-property-passing-the-ku-klux-klan-act.htm)
 
 ## Did You Know?
 

@@ -2,6 +2,7 @@
 title: Ludwig van Beethoven
 era: 1770–1827
 summary: German composer whose bold, emotionally powerful works helped bridge the Classical and Romantic eras.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Beethoven inherited balanced Classical forms from Haydn and Mozart but stretched
 ## Impact / Legacy
 
 Beethoven changed expectations of what instrumental music could communicate. Romantic composers treated him as a model of the independent artist expressing personal struggle and heroic ambition. His symphonies remain central to orchestral repertory, while “Ode to Joy” has become an international symbol of unity.
+
+## A letter that stayed in a drawer
+
+In October 1802 Beethoven wrote to his brothers from Heiligenstadt, a village near Vienna. He wanted them to understand why he sometimes avoided company. Joining a conversation could mean revealing how little he could hear. The document, found after his death, gives a listener something a concert program rarely conveys: the difference between composing in private and trying to follow a conversation in a crowded room. [Beethoven-Haus facsimile of the letter](https://www.beethoven.de/de/media/view/5488179599638528/Ludwig%2Bvan%2BBeethoven%2C%2BBrief%2Ban%2Bseine%2BBr%C3%BCder%2BKaspar%2BKarl%2Bund%2BJohann%2C%2BHeiligenstadt%2Bvom%2B6.%2Bund%2B10.%2BOktober%2B1802)
 
 ## Did You Know?
 

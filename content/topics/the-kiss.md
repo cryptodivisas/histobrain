@@ -2,7 +2,7 @@
 title: The Kiss
 era: "1908–1909"
 summary: "Look past Klimt’s gold surface to see how costume patterns, exposed skin, and the edge of a meadow shape The Kiss."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Where do the two figures meet?
@@ -15,4 +15,4 @@ Start at the necks and look down. The man’s garment contains long, dark rectan
 
 ## Try looking from the edge inward
 
-Find the woman’s feet near the edge of the flowered ground and follow the line up to her hands. Then start over at the upper corners and move inward from the plain gold background. The first route puts the weight and balance of the figures in view. The second makes the embrace read like a jewel set into a flat field. Both are present in the same image. You can describe the effect without assigning the couple an identity or treating their expressions as evidence of a single story. [Belvedere, collection guide](https://www.belvedere.at/sites/default/files/jart-files/Galeriefuehrer-Belvedere-Engl.pdf)
+Find the woman’s feet near the edge of the flowered ground and follow the line up to her hands. Then start over at the upper corners and move inward from the plain gold background. The first route puts the weight and balance of the figures in view. The second makes the embrace read like a jewel set into a flat field. Step back until the faces soften into the gold, then move close enough to pick out the edges of the hands. Both effects are present in the same image. You can describe the effect without assigning the couple an identity or treating their expressions as evidence of a single story. [Belvedere, collection guide](https://www.belvedere.at/sites/default/files/jart-files/Galeriefuehrer-Belvedere-Engl.pdf)

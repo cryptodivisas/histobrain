@@ -2,6 +2,7 @@
 title: The Godfather
 era: 1972
 summary: Francis Ford Coppola’s crime epic about the Corleone family, power, loyalty, and the transformation of Michael Corleone.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ The story is organized around Michael’s transformation from decorated war vete
 ## Impact / Legacy
 
 *The Godfather* reshaped the gangster film by treating organized crime as a family institution with traditions, business pressures, and political connections. It influenced generations of filmmakers and led to two sequels. Its dialogue, performances, and visual style remain among the most referenced in cinema.
+
+## Two rooms at one wedding
+
+Cinematographer Gordon Willis allowed parts of Vito’s face to fall deep into shadow. Outside, daylight floods the wedding party. Each cut between the two spaces changes what the viewer knows about the celebration. While Connie’s guests dance, other visitors use the occasion to ask her father for favors. The family’s public hospitality and private obligations share a guest list. [American Society of Cinematographers on Gordon Willis](https://theasc.com/article/a-century-of-inspiration/)
 
 ## Did You Know?
 

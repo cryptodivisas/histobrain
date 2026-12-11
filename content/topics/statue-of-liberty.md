@@ -2,7 +2,7 @@
 title: Statue of Liberty
 era: dedicated 1886
 summary: "See how the Statue of Liberty’s thin copper skin stands up and how a poem added an immigration meaning to the monument."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Two things to notice at the harbor
@@ -16,3 +16,7 @@ The figure looks solid from across the harbor, but it was made by hammering rela
 ## A poem adds a new reading
 
 Emma Lazarus wrote *The New Colossus* for an 1883 fundraiser for the pedestal. A plaque with the poem was installed in 1903. Its welcome to people arriving from abroad became closely associated with the statue as an immigration symbol. The dates are worth keeping distinct: a fundraising poem preceded the dedication, and its permanent display came later. Compare its vision of welcome with the date on the tablet. The writing on the figure points back to independence, while the writing inside the pedestal helped later audiences see the figure as a host. [National Park Service, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm)
+
+## What color was the original surface?
+
+The green visible from the harbor developed gradually. Fresh copper is reddish brown. As the metal reacted with its surroundings, a green patina spread across the sheets. This layer slows further corrosion. Removing it just to recover the original color would also remove a useful part of the statue’s protection. [National Park Service on the statue’s copper skin](https://www.nps.gov/stli/planyourvisit/frequently-asked-questions-statue-of-liberty.htm)

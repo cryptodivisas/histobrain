@@ -2,6 +2,7 @@
 title: Boston Tea Party
 era: 1773
 summary: The Boston Tea Party was a protest in which American colonists destroyed British tea to oppose taxation and imperial control.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -33,6 +34,10 @@ The British government reacted harshly. In 1774, Parliament passed the Coercive 
 The Boston Tea Party helped push colonial leaders toward wider cooperation. It influenced the calling of the First Continental Congress in 1774 and deepened the divide that would soon lead to war at Lexington and Concord in 1775.
 
 Today, the Boston Tea Party is remembered as a turning point in American history. It symbolizes protest against perceived injustice and remains a central event in the story of the American Revolution.
+
+## Why the arrival dates mattered
+
+The arrival of the *Dartmouth* started a customs deadline. Meetings and watches at the waterfront followed as residents tried to prevent the cargo from being landed. Two more vessels, the *Eleanor* and *Beaver*, joined it. By the evening of December 16 the dispute had narrowed to a practical question: could the vessels leave with their cargo still aboard? [National Park Service timeline of the protest](https://www.nps.gov/articles/000/boston-tea-party-in-real-time.htm)
 
 ## Did You Know?
 

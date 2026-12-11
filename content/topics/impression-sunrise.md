@@ -2,6 +2,7 @@
 title: Impression, Sunrise
 era: 1872
 summary: Claude Monet painting whose title gave Impressionism its name and helped define a new way of seeing modern life and light.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ When the painting was exhibited in 1874, critics mocked its loose appearance. On
 ## Legacy
 
 Today, the painting is recognized as a turning point in art history. It helped open the way for later experimentation in color, brushwork, and perception. Impressionism transformed painting by encouraging artists to depict experience as it is felt and seen in passing rather than frozen in formal perfection.
+
+## The title that traveled
+
+Imagine seeing the canvas without a label. It might be hard to tell dawn from dusk. The title supplied the time of day, but the word that caught Louis Leroy’s attention was “Impression.” His satirical review of the 1874 exhibition helped turn a description of one view into a name for a whole group. [Musée Marmottan Monet collection record](https://www.marmottan.fr/notice/4014/)
 
 ## Did You Know?
 

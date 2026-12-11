@@ -2,6 +2,7 @@
 title: Spirited Away
 era: 2001
 summary: Hayao Miyazaki’s animated fantasy about a young girl navigating a spirit bathhouse and discovering courage, empathy, and independence.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Chihiro’s name is taken from her when Yubaba renames her Sen, making memory an
 ## Impact / Legacy
 
 The film became one of Japan’s greatest box-office successes and introduced many international viewers to Studio Ghibli. Its richly observed animation and refusal to over-explain the spirit world influenced filmmakers and strengthened the global standing of animated cinema.
+
+## A bath that cleans a river
+
+The bathhouse staff recoil from a foul-smelling guest. Chihiro gets close enough to notice something stuck in its side. Once the workers pull together on a rope, a bicycle emerges, followed by a mass of discarded objects. The scene quietly reverses the initial diagnosis. The visitor is a river carrying what people have thrown into it, and the disgust belongs elsewhere. [Roger Ebert’s review](https://www.rogerebert.com/reviews/spirited-away-2002)
 
 ## Did You Know?
 

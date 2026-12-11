@@ -2,6 +2,7 @@
 title: Black Death
 era: 1346–1353
 summary: The Black Death was a devastating pandemic that killed millions across Eurasia and transformed medieval society.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -33,6 +34,10 @@ The pandemic also reshaped religion, culture, and public health. Many people tur
 The Black Death also fueled persecution. Jewish communities were falsely accused of poisoning wells and suffered massacres in several European towns. These attacks revealed how fear and misinformation can intensify human tragedy during a crisis.
 
 In the long term, the pandemic encouraged more organized public health responses, including quarantine systems and urban sanitation measures. Its legacy remains central to the study of medieval history, epidemiology, and the history of global connections.
+
+## What survives inside a tooth?
+
+East Smithfield in London was established as an emergency cemetery during the epidemic. Its unusually narrow burial dates let researchers connect the remains to a specific outbreak. Fragments of bacterial DNA recovered from teeth helped scientists reconstruct a draft genome of *Yersinia pestis*. That identification answers a different question from estimates of how many people died. [Bos and colleagues’ study in Nature](https://pure.mpg.de/rest/items/item_1552379_6/component/file_2126900/content#page=1)
 
 ## Did You Know?
 

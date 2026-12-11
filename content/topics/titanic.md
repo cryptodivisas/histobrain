@@ -2,6 +2,7 @@
 title: Titanic
 era: 1997
 summary: James Cameron’s historical romance set aboard the doomed RMS Titanic, combining intimate drama with large-scale disaster filmmaking.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ An elderly Rose narrates the central story from the present, framing the past as
 ## Impact / Legacy
 
 *Titanic* became a global phenomenon and one of the highest-grossing films ever released. It renewed public interest in the historical ship and demonstrated that effects-heavy spectacle could be driven by romance and character. Its visual recreation of the sinking became the popular reference point for the event.
+
+## Two ways to read a portrait
+
+For the salvage crew, the drawing from a safe is evidence that a valuable necklace was once on board. For the woman watching the news, it is a portrait of her younger self. When Rose begins to tell her story, the same object gives the film permission to leave the wreck and enter a passenger’s memory. The searchers and the audience start looking for different things. [Vanity Fair’s viewing guide](https://www.vanityfair.com/hollywood/2023/06/watch-titanic-on-netflix-a-viewing-guide)
 
 ## Did You Know?
 

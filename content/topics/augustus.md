@@ -2,13 +2,14 @@
 title: Augustus
 era: 63 BC–14 AD
 summary: First Roman emperor who transformed the Republic into the Empire and initiated the Pax Romana.
+updatedAt: "2026-12-10"
 ---
 
 
 
 ## Overview
 
-Augustus, originally known as Octavian, was the first emperor of Rome and one of the most influential political leaders in world history. His reign marked the transition from the Roman Republic to the Roman Empire, establishing a new system of governance that would last for centuries. Under his rule, Rome experienced stability and expansion during a period known as the Pax Romana.
+Augustus, born Gaius Octavius and usually called Octavian by historians before 27 BCE, was the first emperor of Rome and one of the most influential political leaders in world history. His reign marked the transition from the Roman Republic to the Roman Empire, establishing a new system of governance that would last for centuries. Under his rule, Rome experienced stability and expansion during a period known as the Pax Romana.
 
 ## Early Life
 
@@ -26,9 +27,13 @@ Augustus restructured the Roman military into a professional standing army and i
 
 Augustus established the foundations of imperial Rome. His leadership ensured long-term stability and influenced governance systems for centuries. His reign is considered one of the most successful in history.
 
+## Three names on a single timeline
+
+A coin, a textbook and an inscription can seem to describe different people. His birth name was Gaius Octavius. He took Caesar’s name after his adoption, although historians generally call him Octavian in accounts of the civil wars. In 27 BCE the Senate conferred the honorific Augustus. Following the names reveals how he presented his authority at different stages. [The Met’s history of imperial Rome](https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d)
+
 ## Did You Know?
 
 - Augustus ruled for over 40 years.  
 - His reign began the Pax Romana.  
 - He was Julius Caesar’s adopted son.  
-- He claimed to have “restored the Republic.”  
+- He claimed to have “restored the Republic.”

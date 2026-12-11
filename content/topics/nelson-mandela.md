@@ -2,6 +2,7 @@
 title: Nelson Mandela
 era: 1918–2013
 summary: South African anti-apartheid leader who became the nation’s first Black president and a global symbol of reconciliation.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Mandela initially supported nonviolent protest, but after the apartheid governme
 ## Presidency and Legacy
 
 Mandela was elected president in 1994 in South Africa’s first fully democratic election. He worked to reduce racial tensions and supported the Truth and Reconciliation Commission, which sought to address apartheid-era crimes without descending into civil war. Mandela remains a lasting symbol of dignity, justice, and forgiveness.
+
+## Reading a prison number
+
+The familiar number 466/64 records a particular admission to Robben Island in 1964. It was not a single identifier used for all 27 years of Mandela’s imprisonment. The foundation’s chronology places different numbers beside stays in Pretoria and on the island. Following those entries shows that even a very familiar symbol can compress a complicated sequence of transfers. [Nelson Mandela Foundation prison timeline](https://www.nelsonmandela.org/prison-timeline)
 
 ## Did You Know?
 

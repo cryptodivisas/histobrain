@@ -2,6 +2,7 @@
 title: "Star Wars: A New Hope"
 era: 1977
 summary: George Lucas’s space opera that introduced Luke Skywalker, Princess Leia, Darth Vader, and a galaxy-spanning modern mythology.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Luke’s journey follows a classic call-to-adventure pattern: he meets a mentor,
 ## Impact / Legacy
 
 The film accelerated the era of effects-driven event movies and transformed merchandising, sound design, and franchise planning. Characters, phrases, and musical themes entered global popular culture. Its success gave Lucas the foundation to expand the story through films, television, publishing, and games.
+
+## What two suns tell us
+
+Luke has just learned that his uncle expects him to stay on the farm for another season. He walks outside and looks across the desert. One sun would tell us the day was ending. The second makes the sky unmistakably alien. With no dialogue, the shot establishes both how far this place is from Earth and how ordinary Luke’s disappointment is. [Lucasfilm on the double sunset](https://www.starwars.com/news/40-memorable-moments-in-star-wars-a-new-hope)
 
 ## Did You Know?
 

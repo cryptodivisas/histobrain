@@ -2,7 +2,7 @@
 title: Casablanca
 era: 1942
 summary: "Follow the letters of transit, the Paris flashback, and the final airport decision to see how Casablanca turns a romance into a wartime choice."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Why are the letters of transit at the center?
@@ -16,3 +16,7 @@ The film first lets viewers meet the guarded Rick in his café. When the flashba
 ## The airport puts a private choice in public context
 
 The final scene brings together the film’s practical question about passage and its emotional question about loyalty. Compare Rick’s earlier reluctance to get involved with his decision at the airport. What changed in the evidence he had about Ilsa? What changed in his willingness to act on behalf of somebody else? The story works because the answers affect which characters get out of the city. The film won Academy Awards for Outstanding Motion Picture, directing, and screenplay at the 1944 ceremony. [Academy of Motion Picture Arts and Sciences, 1944 awards](https://www.oscars.org/oscars/ceremonies/1944)
+
+## The decision behind a nod
+
+Rick insists that he stays out of politics, a position that gets harder to defend when German officers start singing in his café. Victor Laszlo calls for the French anthem. Before the band plays, its leader looks to Rick. A nod lasting only a moment changes the whole room: patrons who have been trying to get out of Europe now stand and sing together. [British Film Institute on the café scene](https://www.bfi.org.uk/features/casablanca-quotes-humphrey-bogart-ingrid-bergman)

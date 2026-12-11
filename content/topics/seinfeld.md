@@ -2,7 +2,7 @@
 title: Seinfeld
 era: 1989–1998
 summary: "Use The Chinese Restaurant to see how a single location and three competing priorities turn waiting for a table into a sitcom plot."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## How can waiting for a table carry an episode?
@@ -16,3 +16,7 @@ Elaine is hungry. George wants to make a call. Jerry wants to get to the movie a
 ## A small test for sitcom structure
 
 When you watch, track one character’s goal and jot down each time it collides with someone else’s. Then try the same thing for another character. The episode’s energy comes from these brief collisions and from the fact that leaving is always possible but never quite appealing. This is more precise than calling the show a comedy about nothing. An ordinary situation gives the writers rules the viewer already understands, so changes in who waits, who gives up, and who gets served can carry the story.
+
+## A costume with a paper trail
+
+Jerry struggles to hear a softly spoken designer and responds as though he understands. Only later does he discover that he has agreed to model her extravagant shirt on morning television. The Smithsonian preserves the garment, down to its ruffles. Even without the dialogue it tells half the joke: a man who tried to avoid a small embarrassment must now dress for a national one. [Smithsonian collection record](https://americanhistory.si.edu/collections/object/nmah_1287219)

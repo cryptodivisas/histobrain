@@ -13871,7 +13871,7 @@
         "image": "/questions/8c5858ce2451263d.jpg"
       }
     ],
-    "fact": "The Beatles were an English rock band formed in Liverpool by John Lennon, Paul McCartney, George Harrison, and Ringo Starr.",
+    "fact": "The Beatles formed in Liverpool in 1960. Ringo Starr joined John Lennon, Paul McCartney and George Harrison in 1962.",
     "category": "Music",
     "source": "/topics/the-beatles",
     "bankVersion": "topic-bank-v1"
@@ -14069,7 +14069,7 @@
   {
     "name": "The Beatles",
     "image": "/questions/39ed422a5606dfad.jpg",
-    "clue": "This musician or group were an English rock band formed in Liverpool by John Lennon, Paul McCartney, George Harrison, and Ringo Starr.",
+    "clue": "Which Liverpool band replaced drummer Pete Best with Ringo Starr in August 1962?",
     "wrong_options": [
       {
         "name": "Michael Jackson",
@@ -17470,7 +17470,7 @@
   {
     "name": "Seinfeld",
     "image": "/questions/4d9ad2a8e4a002d5.png",
-    "clue": "This television series is an American sitcom created by Larry David and Jerry This television series.",
+    "clue": "In which sitcom do Jerry, Elaine and George spend nearly an entire episode waiting for a table at a Chinese restaurant?",
     "wrong_options": [
       {
         "name": "The Fresh Prince of Bel-Air",
@@ -18230,7 +18230,7 @@
   {
     "name": "Seinfeld",
     "image": "/questions/4d9ad2a8e4a002d5.png",
-    "clue": "This television series matches this description: Stars Jerry This television series, Jason Alexander, Julia Louis-Dreyfus, and Michael Richards.",
+    "clue": "Which New York comedy cast Jason Alexander as George Costanza and Julia Louis-Dreyfus as Elaine Benes?",
     "wrong_options": [
       {
         "name": "The Wire",
@@ -18420,7 +18420,7 @@
   {
     "name": "Seinfeld",
     "image": "/questions/4d9ad2a8e4a002d5.png",
-    "clue": "This television series was created by Larry David and Jerry This television series.",
+    "clue": "Which sitcom grew out of a collaboration between Larry David and a stand-up comic playing a fictional version of himself?",
     "wrong_options": [
       {
         "name": "Avatar: The Last Airbender",
@@ -21984,7 +21984,7 @@
         "image": "/questions/8c5858ce2451263d.jpg"
       }
     ],
-    "fact": "The Beatles were an English rock band formed in Liverpool by John Lennon, Paul McCartney, George Harrison, and Ringo Starr.",
+    "fact": "The Beatles formed in Liverpool in 1960. Ringo Starr joined John Lennon, Paul McCartney and George Harrison in 1962.",
     "category": "Music",
     "source": "/topics/the-beatles",
     "bankVersion": "topic-bank-v2"
@@ -23018,7 +23018,7 @@
   {
     "name": "Seinfeld",
     "image": "/questions/4d9ad2a8e4a002d5.png",
-    "clue": "Identify the television series that is an American sitcom created by Larry David and Jerry This television series.",
+    "clue": "In which sitcom does Cosmo Kramer live across the hall from a comedian named Jerry?",
     "wrong_options": [
       {
         "name": "The Fresh Prince of Bel-Air",
@@ -26259,7 +26259,7 @@
         "image": "/questions/8c5858ce2451263d.jpg"
       }
     ],
-    "fact": "The Beatles were an English rock band formed in Liverpool by John Lennon, Paul McCartney, George Harrison, and Ringo Starr.",
+    "fact": "The Beatles formed in Liverpool in 1960. Ringo Starr joined John Lennon, Paul McCartney and George Harrison in 1962.",
     "category": "Music",
     "source": "/topics/the-beatles",
     "bankVersion": "topic-bank-v3"
@@ -27293,7 +27293,7 @@
   {
     "name": "Seinfeld",
     "image": "/questions/4d9ad2a8e4a002d5.png",
-    "clue": "What television series is an American sitcom created by Larry David and Jerry This television series?",
+    "clue": "In which sitcom does George Costanza try to get a phone call at a Chinese restaurant while his companions wait for a table?",
     "wrong_options": [
       {
         "name": "The Fresh Prince of Bel-Air",
@@ -28623,7 +28623,7 @@
   {
     "name": "The Beatles",
     "image": "/questions/39ed422a5606dfad.jpg",
-    "clue": "Which musician or group were an English rock band formed in Liverpool by John Lennon, Paul McCartney, George Harrison, and Ringo Starr?",
+    "clue": "Which Liverpool band developed its live act in Hamburg before releasing “Love Me Do” in Britain in 1962?",
     "wrong_options": [
       {
         "name": "Michael Jackson",
@@ -29056,5 +29056,1805 @@
     "category": "TV Series",
     "source": "/topics/the-sopranos",
     "bankVersion": "topic-bank-v4"
+  },
+  {
+    "name": "Hadrian's Wall",
+    "image": "/questions/20d20ca5bd05e85f.png",
+    "clue": "Which Roman frontier in northern England had small gated forts at intervals of about one Roman mile?",
+    "wrong_options": [
+      {
+        "name": "Pula Arena",
+        "image": "/questions/1c5933c0e301876e.jpg"
+      },
+      {
+        "name": "Pantheon",
+        "image": "/questions/94ef73e7b43015f6.jpg"
+      }
+    ],
+    "fact": "The original plan put two towers between neighboring milecastles. Larger forts later changed that regular spacing.",
+    "category": "Landmarks",
+    "source": "/topics/hadrians-wall",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Eiffel Tower",
+    "image": "/questions/8ab7452248314ab7.jpg",
+    "clue": "Which Paris landmark was painted in five shades in 1899, fading from orange-yellow at the base to pale yellow at the top?",
+    "wrong_options": [
+      {
+        "name": "Big Ben",
+        "image": "/questions/dfe97d37e23cef28.jpg"
+      },
+      {
+        "name": "Statue of Liberty",
+        "image": "/questions/3a5f5b5d9422cc8b.jpg"
+      }
+    ],
+    "fact": "The painters used a gradient to even out the structure’s appearance against the sky. The paint also protects the iron from corrosion.",
+    "category": "Landmarks",
+    "source": "/topics/eiffel-tower",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Big Ben",
+    "image": "/questions/dfe97d37e23cef28.jpg",
+    "clue": "Which London bell sounds the hours for a clock whose keepers fine-tune its pendulum with old pennies?",
+    "wrong_options": [
+      {
+        "name": "Eiffel Tower",
+        "image": "/questions/8ab7452248314ab7.jpg"
+      },
+      {
+        "name": "Statue of Liberty",
+        "image": "/questions/3a5f5b5d9422cc8b.jpg"
+      }
+    ],
+    "fact": "Adding a penny speeds the Great Clock up by about two-fifths of a second per day. The coins adjust the clock, not the bell.",
+    "category": "Landmarks",
+    "source": "/topics/big-ben",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Machu Picchu",
+    "image": "/questions/07e767f94941cc3f.jpg",
+    "clue": "Which Andean settlement has stone terraces stepping down a narrow ridge above the Urubamba River?",
+    "wrong_options": [
+      {
+        "name": "Stonehenge",
+        "image": "/questions/ab6a066ae36477c7.jpg"
+      },
+      {
+        "name": "Hadrian's Wall",
+        "image": "/questions/20d20ca5bd05e85f.png"
+      }
+    ],
+    "fact": "The terraces are part of a much larger Inca landscape. Trails and water channels connect the central buildings to outlying sites.",
+    "category": "Landmarks",
+    "source": "/topics/machu-picchu",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Parthenon",
+    "image": "/questions/2aaa479907b695eb.jpg",
+    "clue": "Which temple on the Acropolis had an Ionic frieze running behind its outer row of Doric columns?",
+    "wrong_options": [
+      {
+        "name": "Pantheon",
+        "image": "/questions/94ef73e7b43015f6.jpg"
+      },
+      {
+        "name": "Pula Arena",
+        "image": "/questions/1c5933c0e301876e.jpg"
+      }
+    ],
+    "fact": "Many scholars identify the gathering of riders, attendants and animals as the Panathenaic procession. Its placement made the viewer look up between columns.",
+    "category": "Landmarks",
+    "source": "/topics/parthenon",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Pula Arena",
+    "image": "/questions/1c5933c0e301876e.jpg",
+    "clue": "Which Croatian amphitheater directed crowds to their seats through four rectangular towers with wooden stairs?",
+    "wrong_options": [
+      {
+        "name": "Pantheon",
+        "image": "/questions/94ef73e7b43015f6.jpg"
+      },
+      {
+        "name": "Parthenon",
+        "image": "/questions/2aaa479907b695eb.jpg"
+      }
+    ],
+    "fact": "The building follows a slope. Its downhill exterior needs more levels than the uphill side, even though both sides serve the same oval seating area.",
+    "category": "Landmarks",
+    "source": "/topics/pula-arena",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Statue of Liberty",
+    "image": "/questions/3a5f5b5d9422cc8b.jpg",
+    "clue": "Which gift in New York Harbor went from copper brown to green without a coat of green paint?",
+    "wrong_options": [
+      {
+        "name": "Eiffel Tower",
+        "image": "/questions/8ab7452248314ab7.jpg"
+      },
+      {
+        "name": "Big Ben",
+        "image": "/questions/dfe97d37e23cef28.jpg"
+      }
+    ],
+    "fact": "Exposure to the air produced a patina on the copper sheets. That surface layer helps protect the metal beneath it.",
+    "category": "Landmarks",
+    "source": "/topics/statue-of-liberty",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Stonehenge",
+    "image": "/questions/ab6a066ae36477c7.jpg",
+    "clue": "Which monument combines massive sarsens from southern England with smaller bluestones traced to southwest Wales?",
+    "wrong_options": [
+      {
+        "name": "Hadrian's Wall",
+        "image": "/questions/20d20ca5bd05e85f.png"
+      },
+      {
+        "name": "Machu Picchu",
+        "image": "/questions/07e767f94941cc3f.jpg"
+      }
+    ],
+    "fact": "Researchers matched most of the large sarsens to West Woods in Wiltshire. The Welsh stones made a much longer journey to the site.",
+    "category": "Landmarks",
+    "source": "/topics/stonehenge",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Taj Mahal",
+    "image": "/questions/00691b32575e329b.jpg",
+    "clue": "Which riverside mausoleum in Agra has flowers made of colored stones fitted into white marble?",
+    "wrong_options": [
+      {
+        "name": "Parthenon",
+        "image": "/questions/2aaa479907b695eb.jpg"
+      },
+      {
+        "name": "Pantheon",
+        "image": "/questions/94ef73e7b43015f6.jpg"
+      }
+    ],
+    "fact": "Inlay adds color by fitting cut stones into a surface. Nearby relief carvings produce a different effect by catching light on raised petals.",
+    "category": "Landmarks",
+    "source": "/topics/taj-mahal",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Pantheon",
+    "image": "/questions/94ef73e7b43015f6.jpg",
+    "clue": "Which ancient building in Rome could fit an imaginary sphere touching both the pavement and its central roof opening?",
+    "wrong_options": [
+      {
+        "name": "Parthenon",
+        "image": "/questions/2aaa479907b695eb.jpg"
+      },
+      {
+        "name": "Pula Arena",
+        "image": "/questions/1c5933c0e301876e.jpg"
+      }
+    ],
+    "fact": "The height to the oculus and the interior diameter are both just over 43 meters. The dome forms the upper half of that imaginary sphere.",
+    "category": "Landmarks",
+    "source": "/topics/pantheon",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Impression, Sunrise",
+    "image": "/questions/bf8627caa480038c.jpg",
+    "clue": "Which Monet harbor view gave an entire art movement its name after a critic mocked its title in 1874?",
+    "wrong_options": [
+      {
+        "name": "Water Lilies",
+        "image": "/questions/6d314dfbad74eda9.jpg"
+      },
+      {
+        "name": "Nighthawks",
+        "image": "/questions/5564f817cba76ac2.jpg"
+      }
+    ],
+    "fact": "The view shows Le Havre at daybreak. Louis Leroy turned a word in the exhibition catalogue into a label for the group of artists.",
+    "category": "Art",
+    "source": "/topics/impression-sunrise",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Kiss",
+    "image": "/questions/8762e9bebfaffc6f.jpg",
+    "clue": "Which Klimt canvas wraps an embracing couple in gold, with rectangles on one robe and rounded motifs on the other?",
+    "wrong_options": [
+      {
+        "name": "The Birth of Venus",
+        "image": "/questions/b8dd949a28613f03.jpg"
+      },
+      {
+        "name": "Las Meninas",
+        "image": "/questions/cc63eae2244f0bb4.jpg"
+      }
+    ],
+    "fact": "The contrasting patterns help separate two figures whose gold garments almost merge. A narrow bed of flowers is visible under their feet.",
+    "category": "Art",
+    "source": "/topics/the-kiss",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Persistence of Memory",
+    "image": "/questions/5d57f043663f766e.jpg",
+    "clue": "In which small Surrealist landscape do limp watches hang from a bare branch and drape over a face-like form?",
+    "wrong_options": [
+      {
+        "name": "Nighthawks",
+        "image": "/questions/5564f817cba76ac2.jpg"
+      },
+      {
+        "name": "Impression, Sunrise",
+        "image": "/questions/bf8627caa480038c.jpg"
+      }
+    ],
+    "fact": "Dalí set the distorted objects against cliffs inspired by the coast of Catalonia. The familiar landscape makes the impossible textures more startling.",
+    "category": "Art",
+    "source": "/topics/the-persistence-of-memory",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Water Lilies",
+    "image": "/questions/6d314dfbad74eda9.jpg",
+    "clue": "Which series did Monet arrange across two oval rooms in Paris so visitors could stand surrounded by a pond?",
+    "wrong_options": [
+      {
+        "name": "Impression, Sunrise",
+        "image": "/questions/bf8627caa480038c.jpg"
+      },
+      {
+        "name": "The Great Wave off Kanagawa",
+        "image": "/questions/5c6544705a16b701.jpg"
+      }
+    ],
+    "fact": "In the Orangerie installation the panels follow the curve of the walls. Without a continuous horizon, reflections and floating plants share the same space.",
+    "category": "Art",
+    "source": "/topics/water-lilies",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Nighthawks",
+    "image": "/questions/5564f817cba76ac2.jpg",
+    "clue": "Which Edward Hopper diner scene lets us see three customers and a server through glass but gives us no visible entrance?",
+    "wrong_options": [
+      {
+        "name": "Las Meninas",
+        "image": "/questions/cc63eae2244f0bb4.jpg"
+      },
+      {
+        "name": "The Persistence of Memory",
+        "image": "/questions/5d57f043663f766e.jpg"
+      }
+    ],
+    "fact": "Omitting the doorway leaves the viewer on the empty street. The brightly lit counter is easy to see yet strangely difficult to imagine entering.",
+    "category": "Art",
+    "source": "/topics/nighthawks",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Great Wave off Kanagawa",
+    "image": "/questions/5c6544705a16b701.jpg",
+    "clue": "Which Hokusai print uses a small triangular swell in the foreground to echo the outline of a distant mountain?",
+    "wrong_options": [
+      {
+        "name": "Water Lilies",
+        "image": "/questions/6d314dfbad74eda9.jpg"
+      },
+      {
+        "name": "Impression, Sunrise",
+        "image": "/questions/bf8627caa480038c.jpg"
+      }
+    ],
+    "fact": "The smaller crest repeats the shape of Fuji. The larger arc above it frames the mountain almost like a second border inside the print.",
+    "category": "Art",
+    "source": "/topics/the-great-wave-off-kanagawa",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Night Watch",
+    "image": "/questions/a457b7188d8dd589.jpg",
+    "clue": "Which group portrait lost a strip of figures on the left when it was trimmed to fit Amsterdam’s city hall in 1715?",
+    "wrong_options": [
+      {
+        "name": "Las Meninas",
+        "image": "/questions/cc63eae2244f0bb4.jpg"
+      },
+      {
+        "name": "Guernica",
+        "image": "/questions/72ae18a70f67179b.jpg"
+      }
+    ],
+    "fact": "A smaller painted copy made before the trimming preserves the missing edges. It shows that the two leading officers originally stood farther off center.",
+    "category": "Art",
+    "source": "/topics/the-night-watch",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Birth of Venus",
+    "image": "/questions/b8dd949a28613f03.jpg",
+    "clue": "In which Botticelli scene does a figure on shore hold out a flowered cloak as winds blow a shell toward her?",
+    "wrong_options": [
+      {
+        "name": "The Kiss",
+        "image": "/questions/8762e9bebfaffc6f.jpg"
+      },
+      {
+        "name": "Water Lilies",
+        "image": "/questions/6d314dfbad74eda9.jpg"
+      }
+    ],
+    "fact": "The familiar title names an earlier moment in the myth. The canvas actually shows the goddess approaching land, where someone is ready to cover her.",
+    "category": "Art",
+    "source": "/topics/the-birth-of-venus",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Guernica",
+    "image": "/questions/72ae18a70f67179b.jpg",
+    "clue": "Which black-and-white mural with a bull and a wounded horse was made for Spain’s pavilion in Paris in 1937?",
+    "wrong_options": [
+      {
+        "name": "The Night Watch",
+        "image": "/questions/a457b7188d8dd589.jpg"
+      },
+      {
+        "name": "Nighthawks",
+        "image": "/questions/5564f817cba76ac2.jpg"
+      }
+    ],
+    "fact": "Picasso painted it after the bombing of a Basque town. Visitors first encountered it as part of the Spanish Republic’s exhibit at an international exposition.",
+    "category": "Art",
+    "source": "/topics/guernica",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Las Meninas",
+    "image": "/questions/cc63eae2244f0bb4.jpg",
+    "clue": "Which palace interior shows a painter beside the back of an enormous canvas and a royal couple reflected on the far wall?",
+    "wrong_options": [
+      {
+        "name": "The Night Watch",
+        "image": "/questions/a457b7188d8dd589.jpg"
+      },
+      {
+        "name": "The Birth of Venus",
+        "image": "/questions/b8dd949a28613f03.jpg"
+      }
+    ],
+    "fact": "The mirror contains Philip IV and Mariana of Austria. Their tiny reflections raise a puzzle about whether we occupy the space where the royal sitters might stand.",
+    "category": "Art",
+    "source": "/topics/las-meninas",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Alexander Graham Bell",
+    "image": "/questions/e66ab1c8cd2d542b.jpg",
+    "clue": "Which inventor followed the telephone with a photophone that carried speech on a beam of light in 1880?",
+    "wrong_options": [
+      {
+        "name": "Nikola Tesla",
+        "image": "/questions/337e88e50b088edf.jpg"
+      },
+      {
+        "name": "Isaac Newton",
+        "image": "/questions/5578e7e35aa131da.jpg"
+      }
+    ],
+    "fact": "Working with Charles Sumner Tainter, Bell sent speech across open air in Washington, D.C. The experiment needed light instead of a wire between the two stations.",
+    "category": "Figures",
+    "source": "/topics/alexander-graham-bell",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Augustus",
+    "image": "/questions/78196ac3176a4b87.jpg",
+    "clue": "Which adopted heir of Julius Caesar became Rome’s first emperor after defeating Antony and Cleopatra?",
+    "wrong_options": [
+      {
+        "name": "Nelson Mandela",
+        "image": "/questions/99ce9a9041cd8d76.jpg"
+      },
+      {
+        "name": "Jawaharlal Nehru",
+        "image": "/questions/36fc357a6c29465d.jpg"
+      }
+    ],
+    "fact": "Born Gaius Octavius, he is often called Octavian for the years after his adoption. The Senate granted him the title Augustus in 27 BCE.",
+    "category": "Figures",
+    "source": "/topics/augustus",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Isaac Newton",
+    "image": "/questions/5578e7e35aa131da.jpg",
+    "clue": "Which author of the Principia became Warden of England’s Royal Mint during the Great Recoinage of 1696?",
+    "wrong_options": [
+      {
+        "name": "Nikola Tesla",
+        "image": "/questions/337e88e50b088edf.jpg"
+      },
+      {
+        "name": "Alexander Graham Bell",
+        "image": "/questions/e66ab1c8cd2d542b.jpg"
+      }
+    ],
+    "fact": "Newton later became Master of the Mint. Replacing worn and clipped silver coins put his administrative skills to work on a national scale.",
+    "category": "Figures",
+    "source": "/topics/isaac-newton",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Malcolm X",
+    "image": "/questions/e04a3a80bc93f790.jpg",
+    "clue": "Which Harlem activist made the pilgrimage to Mecca in 1964 and helped found the Organization of Afro-American Unity that year?",
+    "wrong_options": [
+      {
+        "name": "Nelson Mandela",
+        "image": "/questions/99ce9a9041cd8d76.jpg"
+      },
+      {
+        "name": "Frederick Douglass",
+        "image": "/questions/75c6bd891ab0d980.jpg"
+      }
+    ],
+    "fact": "He traveled under the name Malik El-Shabazz. His organizing linked racial discrimination in the United States to an international debate over human rights.",
+    "category": "Figures",
+    "source": "/topics/malcolm-x",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Michelangelo",
+    "image": "/questions/b8c5aeebf14ee3fb.jpg",
+    "clue": "Which artist carved Florence’s David from a block other sculptors had started, then painted the Sistine Chapel ceiling?",
+    "wrong_options": [
+      {
+        "name": "Raphael",
+        "image": "/questions/b63f60c5db510a4e.jpg"
+      },
+      {
+        "name": "Geoffrey Chaucer",
+        "image": "/questions/8521fddc157a4666.jpg"
+      }
+    ],
+    "fact": "The cathedral authorities commissioned the statue, but a committee chose a spot outside Florence’s city hall. The change gave the biblical figure a new civic setting.",
+    "category": "Figures",
+    "source": "/topics/michelangelo",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Nelson Mandela",
+    "image": "/questions/99ce9a9041cd8d76.jpg",
+    "clue": "Which future South African president was registered as prisoner 466/64 on Robben Island after the Rivonia Trial?",
+    "wrong_options": [
+      {
+        "name": "Malcolm X",
+        "image": "/questions/e04a3a80bc93f790.jpg"
+      },
+      {
+        "name": "Jawaharlal Nehru",
+        "image": "/questions/36fc357a6c29465d.jpg"
+      }
+    ],
+    "fact": "The number belongs to one part of Mandela’s imprisonment. His movements between prisons generated several different prisoner numbers over the years.",
+    "category": "Figures",
+    "source": "/topics/nelson-mandela",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Nikola Tesla",
+    "image": "/questions/337e88e50b088edf.jpg",
+    "clue": "Which pioneer of alternating-current motors demonstrated a radio-controlled model boat in New York in 1898?",
+    "wrong_options": [
+      {
+        "name": "Alexander Graham Bell",
+        "image": "/questions/e66ab1c8cd2d542b.jpg"
+      },
+      {
+        "name": "Isaac Newton",
+        "image": "/questions/5578e7e35aa131da.jpg"
+      }
+    ],
+    "fact": "Tesla’s demonstration at Madison Square Garden separated the operator from the boat. Visitors could see it respond without a visible connecting wire.",
+    "category": "Figures",
+    "source": "/topics/nikola-tesla",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Raphael",
+    "image": "/questions/b63f60c5db510a4e.jpg",
+    "clue": "Which painter placed Plato and Aristotle beneath a succession of arches in the Vatican fresco The School of Athens?",
+    "wrong_options": [
+      {
+        "name": "Michelangelo",
+        "image": "/questions/b8c5aeebf14ee3fb.jpg"
+      },
+      {
+        "name": "Geoffrey Chaucer",
+        "image": "/questions/8521fddc157a4666.jpg"
+      }
+    ],
+    "fact": "The two philosophers carry different books and gesture in different directions. The building’s perspective guides the eye to their conversation.",
+    "category": "Figures",
+    "source": "/topics/raphael",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Geoffrey Chaucer",
+    "image": "/questions/8521fddc157a4666.jpg",
+    "clue": "Which English poet sent a company of pilgrims on a storytelling journey to Canterbury, leaving the collection unfinished?",
+    "wrong_options": [
+      {
+        "name": "Michelangelo",
+        "image": "/questions/b8c5aeebf14ee3fb.jpg"
+      },
+      {
+        "name": "Raphael",
+        "image": "/questions/b63f60c5db510a4e.jpg"
+      }
+    ],
+    "fact": "The plan called for stories on both legs of the journey. Only 24 tales survive, some incomplete, giving us a much smaller gathering of voices than the proposed contest.",
+    "category": "Figures",
+    "source": "/topics/geoffrey-chaucer",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Jawaharlal Nehru",
+    "image": "/questions/36fc357a6c29465d.jpg",
+    "clue": "Which first prime minister of independent India wrote letters about natural history to his daughter Indira in 1928?",
+    "wrong_options": [
+      {
+        "name": "Nelson Mandela",
+        "image": "/questions/99ce9a9041cd8d76.jpg"
+      },
+      {
+        "name": "Malcolm X",
+        "image": "/questions/e04a3a80bc93f790.jpg"
+      }
+    ],
+    "fact": "Indira was spending the summer in Mussoorie while her father was in Allahabad. Their separation led to the collection Letters from a Father to His Daughter.",
+    "category": "Figures",
+    "source": "/topics/jawaharlal-nehru",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Apollo 13",
+    "image": "/questions/61372afde2be7a6a.png",
+    "clue": "Which Moon mission turned the lander Aquarius into a lifeboat for Jim Lovell, Jack Swigert and Fred Haise?",
+    "wrong_options": [
+      {
+        "name": "Apollo 11 Moon Landing",
+        "image": "/questions/0719509d0e2e4b8f.jpg"
+      },
+      {
+        "name": "Sputnik 1",
+        "image": "/questions/0b651a8157320352.jpg"
+      }
+    ],
+    "fact": "The crew kept the command module Odyssey largely powered down to save its batteries. They needed it for the final return through Earth’s atmosphere.",
+    "category": "Events",
+    "source": "/topics/apollo-13",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Sputnik 1",
+    "image": "/questions/0b651a8157320352.jpg",
+    "clue": "Which polished Soviet sphere sent radio beeps from orbit in October 1957, opening the age of artificial satellites?",
+    "wrong_options": [
+      {
+        "name": "Apollo 13",
+        "image": "/questions/61372afde2be7a6a.png"
+      },
+      {
+        "name": "Apollo 11 Moon Landing",
+        "image": "/questions/0719509d0e2e4b8f.jpg"
+      }
+    ],
+    "fact": "It circled Earth roughly every 96 minutes. People with suitable radio receivers could hear evidence of the launch without seeing the satellite.",
+    "category": "Events",
+    "source": "/topics/sputnik-1",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Apollo 11 Moon Landing",
+    "image": "/questions/0719509d0e2e4b8f.jpg",
+    "clue": "Which mission ended with the first people to walk on the lunar surface entering a mobile quarantine unit aboard USS Hornet?",
+    "wrong_options": [
+      {
+        "name": "Apollo 13",
+        "image": "/questions/61372afde2be7a6a.png"
+      },
+      {
+        "name": "Sputnik 1",
+        "image": "/questions/0b651a8157320352.jpg"
+      }
+    ],
+    "fact": "The three returning astronauts spent time in isolation as a precaution against possible lunar contamination. Their command module was recovered alongside them.",
+    "category": "Events",
+    "source": "/topics/apollo-11-moon-landing",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Industrial Revolution",
+    "image": "/questions/2909ff725329a0b2.jpg",
+    "clue": "Which economic transformation linked mechanized cotton mills to the steam railway that joined Liverpool and Manchester in 1830?",
+    "wrong_options": [
+      {
+        "name": "French Revolution",
+        "image": "/questions/a3750d96a7b94750.jpg"
+      },
+      {
+        "name": "Fall of the Berlin Wall",
+        "image": "/questions/ad94497039219dec.jpg"
+      }
+    ],
+    "fact": "The railway connected a major port to a manufacturing center. Liverpool Road station in Manchester handled passengers alongside a growing trade in goods.",
+    "category": "Events",
+    "source": "/topics/industrial-revolution",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Black Death",
+    "image": "/questions/454224e0ac9b258e.png",
+    "clue": "Which medieval pandemic left traces of plague bacteria in teeth excavated at London’s East Smithfield burial ground?",
+    "wrong_options": [
+      {
+        "name": "French Revolution",
+        "image": "/questions/a3750d96a7b94750.jpg"
+      },
+      {
+        "name": "Battle of Hastings",
+        "image": "/questions/326e710f8ee49576.jpg"
+      }
+    ],
+    "fact": "Researchers reconstructed a draft genome of Yersinia pestis from victims buried in 1348–50. DNA supplied evidence that written descriptions of symptoms could not.",
+    "category": "Events",
+    "source": "/topics/black-death",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Boston Tea Party",
+    "image": "/questions/0a62300956d23921.jpg",
+    "clue": "Which colonial protest targeted cargo aboard the Dartmouth, Eleanor and Beaver at Griffin’s Wharf in 1773?",
+    "wrong_options": [
+      {
+        "name": "French Revolution",
+        "image": "/questions/a3750d96a7b94750.jpg"
+      },
+      {
+        "name": "Battle of Hastings",
+        "image": "/questions/326e710f8ee49576.jpg"
+      }
+    ],
+    "fact": "The ships carried East India Company tea. Protesters destroyed the cargo after attempts to send it back without paying the duty failed.",
+    "category": "Events",
+    "source": "/topics/boston-tea-party",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Fall of the Berlin Wall",
+    "image": "/questions/ad94497039219dec.jpg",
+    "clue": "Which 1989 event began at crossings such as Bornholmer Strasse after a televised announcement about travel rules?",
+    "wrong_options": [
+      {
+        "name": "French Revolution",
+        "image": "/questions/a3750d96a7b94750.jpg"
+      },
+      {
+        "name": "Boston Tea Party",
+        "image": "/questions/0a62300956d23921.jpg"
+      }
+    ],
+    "fact": "Crowds arrived before guards had clear instructions. The opening of the checkpoints on November 9 came almost eleven months before German reunification.",
+    "category": "Events",
+    "source": "/topics/fall-of-the-berlin-wall",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "French Revolution",
+    "image": "/questions/a3750d96a7b94750.jpg",
+    "clue": "During which upheaval did deputies gather on an indoor tennis court at Versailles and pledge to write a constitution?",
+    "wrong_options": [
+      {
+        "name": "Boston Tea Party",
+        "image": "/questions/0a62300956d23921.jpg"
+      },
+      {
+        "name": "Fall of the Berlin Wall",
+        "image": "/questions/ad94497039219dec.jpg"
+      }
+    ],
+    "fact": "On June 20, 1789, deputies found their usual meeting room closed. The Tennis Court Oath came more than three weeks before the storming of the Bastille.",
+    "category": "Events",
+    "source": "/topics/french-revolution",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "RMS Titanic",
+    "image": "/questions/b009ee8a6e22c017.jpg",
+    "clue": "Which lost ocean liner did a French-American expedition locate after the camera system Argo spotted a boiler on the seabed?",
+    "wrong_options": [
+      {
+        "name": "Apollo 13",
+        "image": "/questions/61372afde2be7a6a.png"
+      },
+      {
+        "name": "Sputnik 1",
+        "image": "/questions/0b651a8157320352.jpg"
+      }
+    ],
+    "fact": "The 1985 search followed debris rather than looking only for an intact hull. The ship’s bow and stern lay in separate sections on the Atlantic floor.",
+    "category": "Events",
+    "source": "/topics/rms-titanic",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Battle of Hastings",
+    "image": "/questions/326e710f8ee49576.jpg",
+    "clue": "Which clash in 1066 is commemorated by an abbey founded by William the Conqueror near the place where Harold died?",
+    "wrong_options": [
+      {
+        "name": "Boston Tea Party",
+        "image": "/questions/0a62300956d23921.jpg"
+      },
+      {
+        "name": "French Revolution",
+        "image": "/questions/a3750d96a7b94750.jpg"
+      }
+    ],
+    "fact": "The abbey gave the surrounding town of Battle its name. Its association with the fighting helps explain why the battlefield is inland from the coastal town in the usual title.",
+    "category": "Events",
+    "source": "/topics/battle-of-hastings",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Domesday Book",
+    "image": "/questions/8a402b2a7e54ee04.jpg",
+    "clue": "Which survey ordered by William the Conqueror recorded who held land before and after 1066 and how much it was worth?",
+    "wrong_options": [
+      {
+        "name": "Bayeux Tapestry",
+        "image": "/questions/c4d24ffb121af8f0.png"
+      },
+      {
+        "name": "Bill of Rights 1689",
+        "image": "/questions/7283dc95bfb2365d.png"
+      }
+    ],
+    "fact": "The 1086 inquiry relied on local testimony. The surviving volumes preserve details of taxable resources such as mills and plow teams as well as names.",
+    "category": "Documents",
+    "source": "/topics/domesday-book",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Emancipation Proclamation",
+    "image": "/questions/bcc6fb053d8655dd.jpg",
+    "clue": "Which wartime order issued by Lincoln on January 1, 1863, applied to enslaved people in designated areas in rebellion?",
+    "wrong_options": [
+      {
+        "name": "Gettysburg Address",
+        "image": "/questions/39940d3ff1cb4142.jpg"
+      },
+      {
+        "name": "Atlantic Charter",
+        "image": "/questions/689570e94c726d85.jpg"
+      }
+    ],
+    "fact": "The order did not cover every slaveholding state. The Thirteenth Amendment later abolished slavery nationwide, with an exception for punishment after conviction.",
+    "category": "Documents",
+    "source": "/topics/emancipation-proclamation",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Bill of Rights 1689",
+    "image": "/questions/7283dc95bfb2365d.png",
+    "clue": "Which English statute followed the offer of the crown to William and Mary and defended free elections to Parliament?",
+    "wrong_options": [
+      {
+        "name": "Universal Declaration of Human Rights",
+        "image": "/questions/4969c435e2b8b72f.jpg"
+      },
+      {
+        "name": "Atlantic Charter",
+        "image": "/questions/689570e94c726d85.jpg"
+      }
+    ],
+    "fact": "A declaration presented to the new monarchs became law later that year. It also protected parliamentary debate from challenges outside Parliament.",
+    "category": "Documents",
+    "source": "/topics/bill-of-rights-1689",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Atlantic Charter",
+    "image": "/questions/689570e94c726d85.jpg",
+    "clue": "Which eight-point statement issued off Newfoundland rejected territorial gains and called for freedom of the seas?",
+    "wrong_options": [
+      {
+        "name": "Universal Declaration of Human Rights",
+        "image": "/questions/4969c435e2b8b72f.jpg"
+      },
+      {
+        "name": "Emancipation Proclamation",
+        "image": "/questions/bcc6fb053d8655dd.jpg"
+      }
+    ],
+    "fact": "The United States was still outside the fighting when Roosevelt and Churchill announced their principles in August 1941. The statement laid out aims without creating a military alliance.",
+    "category": "Documents",
+    "source": "/topics/atlantic-charter",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Gutenberg Bible",
+    "image": "/questions/0cfc087e7025e7d8.jpg",
+    "clue": "Which early European printed work often has 42 lines per column but hand-colored initials that differ from copy to copy?",
+    "wrong_options": [
+      {
+        "name": "Domesday Book",
+        "image": "/questions/8a402b2a7e54ee04.jpg"
+      },
+      {
+        "name": "Epic of Gilgamesh",
+        "image": "/questions/1541cd65f879612e.jpg"
+      }
+    ],
+    "fact": "The press reproduced the main Latin text. Individual owners could then commission decoration, so two copies from the same printing can look quite different.",
+    "category": "Documents",
+    "source": "/topics/gutenberg-bible",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Rosetta Stone",
+    "image": "/questions/ee354c08770b6476.jpg",
+    "clue": "Which object records a decree honoring Ptolemy V in two languages but three writing systems?",
+    "wrong_options": [
+      {
+        "name": "Epic of Gilgamesh",
+        "image": "/questions/1541cd65f879612e.jpg"
+      },
+      {
+        "name": "Domesday Book",
+        "image": "/questions/8a402b2a7e54ee04.jpg"
+      }
+    ],
+    "fact": "Egyptian appears twice, in hieroglyphs and in Demotic. The remaining inscription is Greek, so counting scripts gives a different result from counting languages.",
+    "category": "Documents",
+    "source": "/topics/rosetta-stone",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Gettysburg Address",
+    "image": "/questions/39940d3ff1cb4142.jpg",
+    "clue": "Which cemetery dedication speech survives in five known manuscripts in Lincoln’s hand, including the Nicolay and Hay copies?",
+    "wrong_options": [
+      {
+        "name": "Emancipation Proclamation",
+        "image": "/questions/bcc6fb053d8655dd.jpg"
+      },
+      {
+        "name": "Atlantic Charter",
+        "image": "/questions/689570e94c726d85.jpg"
+      }
+    ],
+    "fact": "The Library of Congress holds the two copies named for Lincoln’s secretaries. Small differences between versions make it hard to reconstruct every word heard by the audience.",
+    "category": "Documents",
+    "source": "/topics/gettysburg-address",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Bayeux Tapestry",
+    "image": "/questions/c4d24ffb121af8f0.png",
+    "clue": "Which account of the Norman Conquest was stitched with wool onto nine joined panels of linen?",
+    "wrong_options": [
+      {
+        "name": "Domesday Book",
+        "image": "/questions/8a402b2a7e54ee04.jpg"
+      },
+      {
+        "name": "Gutenberg Bible",
+        "image": "/questions/0cfc087e7025e7d8.jpg"
+      }
+    ],
+    "fact": "Despite its usual name, it is technically embroidery. The craftspeople added figures and lettering to a fabric that had already been woven.",
+    "category": "Documents",
+    "source": "/topics/bayeux-tapestry",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Universal Declaration of Human Rights",
+    "image": "/questions/4969c435e2b8b72f.jpg",
+    "clue": "Which 1948 text owes its inclusive opening about all people being born free and equal in part to India’s Hansa Mehta?",
+    "wrong_options": [
+      {
+        "name": "Atlantic Charter",
+        "image": "/questions/689570e94c726d85.jpg"
+      },
+      {
+        "name": "Bill of Rights 1689",
+        "image": "/questions/7283dc95bfb2365d.png"
+      }
+    ],
+    "fact": "Mehta pressed for wording in Article 1 that explicitly included women. The change is a reminder that the drafting committee drew on voices from several countries.",
+    "category": "Documents",
+    "source": "/topics/universal-declaration-of-human-rights",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Epic of Gilgamesh",
+    "image": "/questions/1541cd65f879612e.jpg",
+    "clue": "In which Mesopotamian story does a king seeking immortality hear a flood survivor describe sending birds out from a boat?",
+    "wrong_options": [
+      {
+        "name": "Rosetta Stone",
+        "image": "/questions/ee354c08770b6476.jpg"
+      },
+      {
+        "name": "Gutenberg Bible",
+        "image": "/questions/0cfc087e7025e7d8.jpg"
+      }
+    ],
+    "fact": "The survivor is Utnapishtim. His account appears on Tablet XI of the Standard Babylonian version and helps explain why the king cannot simply copy his escape from death.",
+    "category": "Documents",
+    "source": "/topics/epic-of-gilgamesh",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Frederick Douglass",
+    "image": "/questions/75c6bd891ab0d980.jpg",
+    "clue": "Which formerly enslaved abolitionist published The North Star in Rochester and argued for equal voting rights?",
+    "wrong_options": [
+      {
+        "name": "Ulysses S. Grant",
+        "image": "/questions/37af8df60643a45b.jpg"
+      },
+      {
+        "name": "Andrew Johnson",
+        "image": "/questions/a0820fe5ee9285ac.jpg"
+      }
+    ],
+    "fact": "Frederick Douglass started the newspaper in 1847. Editing his own paper gave him a platform to set the agenda for debate as well as report on it.",
+    "category": "Citizenship",
+    "source": "/topics/frederick-douglass",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Ulysses S. Grant",
+    "image": "/questions/37af8df60643a45b.jpg",
+    "clue": "Which president signed the Enforcement Acts during Reconstruction to protect Black citizens from interference with their political rights?",
+    "wrong_options": [
+      {
+        "name": "Andrew Johnson",
+        "image": "/questions/a0820fe5ee9285ac.jpg"
+      },
+      {
+        "name": "Frederick Douglass",
+        "image": "/questions/75c6bd891ab0d980.jpg"
+      }
+    ],
+    "fact": "The laws of 1870 and 1871 gave federal officials tools to respond when intimidation prevented citizens from exercising rights recognized after the Civil War.",
+    "category": "Citizenship",
+    "source": "/topics/ulysses-s-grant",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Andrew Johnson",
+    "image": "/questions/a0820fe5ee9285ac.jpg",
+    "clue": "Which president succeeded Abraham Lincoln and escaped removal by a single Senate vote in 1868?",
+    "wrong_options": [
+      {
+        "name": "Ulysses S. Grant",
+        "image": "/questions/37af8df60643a45b.jpg"
+      },
+      {
+        "name": "Frederick Douglass",
+        "image": "/questions/75c6bd891ab0d980.jpg"
+      }
+    ],
+    "fact": "The House impeached Andrew Johnson. On each article put to a vote, 35 senators favored conviction and 19 opposed it, one vote short of the required two-thirds.",
+    "category": "Citizenship",
+    "source": "/topics/andrew-johnson",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "“Father of Our Country”",
+    "image": "/questions/4bd1e9459fdf4665.webp",
+    "clue": "Which honorary title belongs to the general who returned his commission to Congress at Annapolis in 1783 and later became the first U.S. president?",
+    "wrong_options": [
+      {
+        "name": "“Father of the Constitution”",
+        "image": "/questions/7f03c7e62bea5cd2.jpg"
+      },
+      {
+        "name": "“The Great Emancipator”",
+        "image": "/questions/bd09d496f7c264db.jpg"
+      }
+    ],
+    "fact": "George Washington’s resignation after the Revolution showed that a commander could return authority to civilian representatives and go back to private life.",
+    "category": "Citizenship",
+    "source": "/topics/father-of-our-country",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "“Father of the Constitution”",
+    "image": "/questions/7f03c7e62bea5cd2.jpg",
+    "clue": "Which nickname honors James Madison for helping shape the Virginia Plan and keeping detailed notes at the 1787 convention?",
+    "wrong_options": [
+      {
+        "name": "“The Great Emancipator”",
+        "image": "/questions/bd09d496f7c264db.jpg"
+      },
+      {
+        "name": "“Father of Our Country”",
+        "image": "/questions/4bd1e9459fdf4665.webp"
+      }
+    ],
+    "fact": "Madison’s records preserve disagreements as well as compromises. His nickname recognizes his influence, not sole authorship of the founding document.",
+    "category": "Citizenship",
+    "source": "/topics/father-of-the-constitution",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "14th Amendment",
+    "image": "/questions/42a5513bacc0e4db.png",
+    "clue": "Which change ratified in 1868 places citizenship, due process and equal protection together in its first section?",
+    "wrong_options": [
+      {
+        "name": "Emancipation Proclamation",
+        "image": "/questions/bcc6fb053d8655dd.jpg"
+      },
+      {
+        "name": "United States Bill of Rights",
+        "image": "/questions/ea45f2f5d6fa5fb8.jpg"
+      }
+    ],
+    "fact": "The Fourteenth Amendment distinguishes citizens from persons. Its due process and equal protection clauses protect people more broadly than citizens alone.",
+    "category": "Citizenship",
+    "source": "/topics/14th-amendment",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Supreme Court",
+    "image": "/questions/d8363045d5ae5dbe.jpg",
+    "clue": "Which federal institution hears oral arguments from lawyers and issues opinions through its justices rather than passing bills?",
+    "wrong_options": [
+      {
+        "name": "(U.S.) Congress",
+        "image": "/questions/42a5513bacc0e4db.png"
+      },
+      {
+        "name": "The Cabinet",
+        "image": "/questions/c1e4153f27140af3.jpg"
+      }
+    ],
+    "fact": "The U.S. Supreme Court usually reviews legal questions from earlier proceedings. Its justices typically work from the existing record instead of calling new witnesses.",
+    "category": "Citizenship",
+    "source": "/topics/supreme-court",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "(U.S.) Congress",
+    "image": "/questions/42a5513bacc0e4db.png",
+    "clue": "Which federal institution must get the House and Senate to agree on the same text before sending a bill to the president?",
+    "wrong_options": [
+      {
+        "name": "Supreme Court",
+        "image": "/questions/d8363045d5ae5dbe.jpg"
+      },
+      {
+        "name": "The Cabinet",
+        "image": "/questions/c1e4153f27140af3.jpg"
+      }
+    ],
+    "fact": "Congress has two chambers. A bill changed by the Senate after House passage still needs agreement on the revised language.",
+    "category": "Citizenship",
+    "source": "/topics/us-congress",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Vote",
+    "image": "/questions/64a46dd412177c96.jpg",
+    "clue": "What can eligible citizens do in federal elections at age 18 thanks to a constitutional change ratified in 1971?",
+    "wrong_options": [
+      {
+        "name": "Run for the U.S. Senate",
+        "image": "/questions/1e9d15efe22f851e.webp"
+      },
+      {
+        "name": "Run for the U.S. House",
+        "image": "/questions/8a59a3ab826d5f86.webp"
+      }
+    ],
+    "fact": "The Twenty-sixth Amendment bars federal and state governments from denying citizens aged 18 or older the ballot because of age.",
+    "category": "Citizenship",
+    "source": "/topics/vote",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Amendments",
+    "image": "/questions/42a5513bacc0e4db.png",
+    "clue": "What kind of constitutional changes may be proposed by two-thirds of both houses and ratified by three-fourths of the states?",
+    "wrong_options": [
+      {
+        "name": "Court rulings",
+        "image": "/questions/d8363045d5ae5dbe.jpg"
+      },
+      {
+        "name": "Executive orders",
+        "image": "/questions/88072a757c817e68.webp"
+      }
+    ],
+    "fact": "Article V separates proposal from ratification. The president’s signature is not required for a constitutional amendment.",
+    "category": "Citizenship",
+    "source": "/topics/amendments",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Aretha Franklin",
+    "image": "/questions/6ad92dbfc9353200.jpg",
+    "clue": "Whose live gospel album Amazing Grace was recorded over two nights at a Los Angeles church in 1972?",
+    "wrong_options": [
+      {
+        "name": "Beyoncé",
+        "image": "/questions/c21008bcb24ba925.jpg"
+      },
+      {
+        "name": "Michael Jackson",
+        "image": "/questions/0a0c627a3b0f10f2.webp"
+      }
+    ],
+    "fact": "Aretha Franklin recorded with the Southern California Community Choir. The congregation’s responses became part of the record.",
+    "category": "Music",
+    "source": "/topics/aretha-franklin",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Beyoncé",
+    "image": "/questions/c21008bcb24ba925.jpg",
+    "clue": "Whose 2018 Coachella performances celebrated historically Black colleges and became the subject of the concert film Homecoming?",
+    "wrong_options": [
+      {
+        "name": "Aretha Franklin",
+        "image": "/questions/6ad92dbfc9353200.jpg"
+      },
+      {
+        "name": "Michael Jackson",
+        "image": "/questions/0a0c627a3b0f10f2.webp"
+      }
+    ],
+    "fact": "Beyoncé put a marching band and dancers at the center of the festival stage. The film cuts between two weekends of performances and the rehearsals behind them.",
+    "category": "Music",
+    "source": "/topics/beyonce",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Bob Marley",
+    "image": "/questions/b8b153b510cd867b.jpg",
+    "clue": "Who brought Jamaican political rivals Michael Manley and Edward Seaga together on stage at the 1978 One Love Peace Concert?",
+    "wrong_options": [
+      {
+        "name": "Elvis Presley",
+        "image": "/questions/ebd05f83d63b2cc4.webp"
+      },
+      {
+        "name": "Michael Jackson",
+        "image": "/questions/0a0c627a3b0f10f2.webp"
+      }
+    ],
+    "fact": "Bob Marley joined the two leaders’ hands above his head during a performance in Kingston. The photograph captured a public gesture of unity during a period of political violence.",
+    "category": "Music",
+    "source": "/topics/bob-marley",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Elvis Presley",
+    "image": "/questions/ebd05f83d63b2cc4.webp",
+    "clue": "Which singer performed Aloha from Hawaii in Honolulu for a satellite broadcast in January 1973?",
+    "wrong_options": [
+      {
+        "name": "Bob Marley",
+        "image": "/questions/b8b153b510cd867b.jpg"
+      },
+      {
+        "name": "Michael Jackson",
+        "image": "/questions/0a0c627a3b0f10f2.webp"
+      }
+    ],
+    "fact": "Elvis Presley performed a rehearsal show on January 12 and the broadcast concert on January 14. American television viewers saw the special later.",
+    "category": "Music",
+    "source": "/topics/elvis-presley",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Johann Sebastian Bach",
+    "image": "/questions/ce1efe82e8996451.jpg",
+    "clue": "Which Leipzig composer turned a father’s attempt to break his daughter’s coffee habit into a comic cantata known as BWV 211?",
+    "wrong_options": [
+      {
+        "name": "Ludwig van Beethoven",
+        "image": "/questions/a88be515bd35561a.jpg"
+      },
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "image": "/questions/be6125104dcd680a.jpg"
+      }
+    ],
+    "fact": "Johann Sebastian Bach wrote the Coffee Cantata for a secular setting. The coffeehouse audience could enjoy a family argument about the very drink on its tables.",
+    "category": "Music",
+    "source": "/topics/johann-sebastian-bach",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Ludwig van Beethoven",
+    "image": "/questions/a88be515bd35561a.jpg",
+    "clue": "Which composer addressed the Heiligenstadt Testament to his brothers in 1802 to explain his increasing isolation?",
+    "wrong_options": [
+      {
+        "name": "Johann Sebastian Bach",
+        "image": "/questions/ce1efe82e8996451.jpg"
+      },
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "image": "/questions/be6125104dcd680a.jpg"
+      }
+    ],
+    "fact": "Ludwig van Beethoven described the social cost of losing his hearing in a letter he kept among his papers. His brothers did not receive it during his lifetime.",
+    "category": "Music",
+    "source": "/topics/ludwig-van-beethoven",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Michael Jackson",
+    "image": "/questions/0a0c627a3b0f10f2.webp",
+    "clue": "Who performed “Billie Jean” in a single sequined glove on the Motown 25 television special in 1983?",
+    "wrong_options": [
+      {
+        "name": "Elvis Presley",
+        "image": "/questions/ebd05f83d63b2cc4.webp"
+      },
+      {
+        "name": "Bob Marley",
+        "image": "/questions/b8b153b510cd867b.jpg"
+      }
+    ],
+    "fact": "Michael Jackson followed a reunion with his brothers with a solo performance. A brief backward glide helped turn the moonwalk into a worldwide sensation.",
+    "category": "Music",
+    "source": "/topics/michael-jackson",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Queen",
+    "image": "/questions/50503bb6e5d6d389.jpg",
+    "clue": "Which band featured Brian May playing the Red Special, an electric guitar he built with his father using wood from an old fireplace?",
+    "wrong_options": [
+      {
+        "name": "The Beatles",
+        "image": "/questions/39ed422a5606dfad.jpg"
+      },
+      {
+        "name": "Bob Marley",
+        "image": "/questions/b8b153b510cd867b.jpg"
+      }
+    ],
+    "fact": "Queen’s guitarist and his father Harold built the instrument at home. Reclaimed mahogany from a fireplace became its neck.",
+    "category": "Music",
+    "source": "/topics/queen",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Beatles",
+    "image": "/questions/39ed422a5606dfad.jpg",
+    "clue": "Which Liverpool group gave its last live public performance on a London rooftop in January 1969?",
+    "wrong_options": [
+      {
+        "name": "Queen",
+        "image": "/questions/50503bb6e5d6d389.jpg"
+      },
+      {
+        "name": "Elvis Presley",
+        "image": "/questions/ebd05f83d63b2cc4.webp"
+      }
+    ],
+    "fact": "The Beatles played above their Apple headquarters at 3 Savile Row, with Billy Preston on keyboards. People in the street could hear a concert they could barely see.",
+    "category": "Music",
+    "source": "/topics/the-beatles",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Wolfgang Amadeus Mozart",
+    "image": "/questions/be6125104dcd680a.jpg",
+    "clue": "Which composer collaborated with librettist Lorenzo Da Ponte on The Marriage of Figaro, Don Giovanni and Così fan tutte?",
+    "wrong_options": [
+      {
+        "name": "Ludwig van Beethoven",
+        "image": "/questions/a88be515bd35561a.jpg"
+      },
+      {
+        "name": "Johann Sebastian Bach",
+        "image": "/questions/ce1efe82e8996451.jpg"
+      }
+    ],
+    "fact": "Wolfgang Amadeus Mozart wrote the music and Da Ponte crafted the Italian texts. Their operas often let several characters reveal conflicting motives at once.",
+    "category": "Music",
+    "source": "/topics/wolfgang-amadeus-mozart",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Black Panther",
+    "image": "/questions/cba13a9bd24a4d18.jpg",
+    "clue": "For which film did Ruth E. Carter draw on Himba body decoration when choosing the deep red worn by the Dora Milaje?",
+    "wrong_options": [
+      {
+        "name": "Star Wars: A New Hope",
+        "image": "/questions/078c4b83ed2f7406.jpg"
+      },
+      {
+        "name": "Spirited Away",
+        "image": "/questions/10b6a522ee721537.png"
+      }
+    ],
+    "fact": "The royal guards in Black Panther wear a red inspired by the ochre mixture used by Himba people. Carter combined many distinct references to dress the fictional nation of Wakanda.",
+    "category": "Movies",
+    "source": "/topics/black-panther",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Casablanca",
+    "image": "/questions/17b045fcce4ddedd.jpg",
+    "clue": "In which wartime film do the customers at Rick’s café sing the French national anthem to drown out German officers?",
+    "wrong_options": [
+      {
+        "name": "The Godfather",
+        "image": "/questions/8ed7c28157c4ef38.jpg"
+      },
+      {
+        "name": "Titanic",
+        "image": "/questions/b009ee8a6e22c017.jpg"
+      }
+    ],
+    "fact": "In Casablanca, Victor Laszlo asks the band to play “La Marseillaise.” Rick’s small nod gives the musicians permission to take a public stand.",
+    "category": "Movies",
+    "source": "/topics/casablanca",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Jaws",
+    "image": "/questions/76bb69200b2ed462.jpg",
+    "clue": "In which thriller does the beach seem to stretch behind Chief Brody as he realizes a swimmer is in danger?",
+    "wrong_options": [
+      {
+        "name": "Jurassic Park",
+        "image": "/questions/2596f1160fbe9edf.jpg"
+      },
+      {
+        "name": "Titanic",
+        "image": "/questions/b009ee8a6e22c017.jpg"
+      }
+    ],
+    "fact": "Jaws uses a dolly zoom. The camera moves toward Brody while the lens zooms out, changing the apparent depth behind him as he sits still.",
+    "category": "Movies",
+    "source": "/topics/jaws",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Jurassic Park",
+    "image": "/questions/2596f1160fbe9edf.jpg",
+    "clue": "In which dinosaur adventure do ripples in a cup of water warn two children that a Tyrannosaurus is approaching?",
+    "wrong_options": [
+      {
+        "name": "Jaws",
+        "image": "/questions/76bb69200b2ed462.jpg"
+      },
+      {
+        "name": "Star Wars: A New Hope",
+        "image": "/questions/078c4b83ed2f7406.jpg"
+      }
+    ],
+    "fact": "Jurassic Park makes the approaching animal visible through its effect on the water. Each new vibration gives the audience another chance to anticipate the next footstep.",
+    "category": "Movies",
+    "source": "/topics/jurassic-park",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Parasite",
+    "image": "/questions/bdfa73440bfbf0b7.jpg",
+    "clue": "Which film follows the Kim family down flight after flight of stairs in a rainstorm, from a wealthy home to their flooded semi-basement?",
+    "wrong_options": [
+      {
+        "name": "The Godfather",
+        "image": "/questions/8ed7c28157c4ef38.jpg"
+      },
+      {
+        "name": "Casablanca",
+        "image": "/questions/17b045fcce4ddedd.jpg"
+      }
+    ],
+    "fact": "In Parasite, the storm barely disturbs the Parks’ hillside home. The long descent reveals where the same rainwater goes and who bears the cost.",
+    "category": "Movies",
+    "source": "/topics/parasite",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Spirited Away",
+    "image": "/questions/10b6a522ee721537.png",
+    "clue": "In which animated film does Chihiro help pull an old bicycle out of a polluted river spirit at a bathhouse?",
+    "wrong_options": [
+      {
+        "name": "The Wizard of Oz",
+        "image": "/questions/371f929220e66d52.jpg"
+      },
+      {
+        "name": "Black Panther",
+        "image": "/questions/cba13a9bd24a4d18.jpg"
+      }
+    ],
+    "fact": "In Spirited Away, what looks like a thorn turns out to be part of a bicycle. Pulling it loose releases a flood of rubbish and reveals the visitor’s identity.",
+    "category": "Movies",
+    "source": "/topics/spirited-away",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Star Wars: A New Hope",
+    "image": "/questions/078c4b83ed2f7406.jpg",
+    "clue": "In which 1977 film does Luke Skywalker watch two suns set over the desert of Tatooine?",
+    "wrong_options": [
+      {
+        "name": "Jurassic Park",
+        "image": "/questions/2596f1160fbe9edf.jpg"
+      },
+      {
+        "name": "Black Panther",
+        "image": "/questions/cba13a9bd24a4d18.jpg"
+      }
+    ],
+    "fact": "In Star Wars: A New Hope, the double sunset places Luke on another world while giving him a familiar frustration: he wants to leave home but has to stay.",
+    "category": "Movies",
+    "source": "/topics/star-wars-a-new-hope",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Godfather",
+    "image": "/questions/8ed7c28157c4ef38.jpg",
+    "clue": "Which crime drama opens by alternating between Connie’s sunny wedding reception and her father Vito hearing requests in a dark study?",
+    "wrong_options": [
+      {
+        "name": "Casablanca",
+        "image": "/questions/17b045fcce4ddedd.jpg"
+      },
+      {
+        "name": "Parasite",
+        "image": "/questions/bdfa73440bfbf0b7.jpg"
+      }
+    ],
+    "fact": "The Godfather gives the celebration and the private meetings very different lighting. The guests outside see a generous host; visitors inside must negotiate for his help.",
+    "category": "Movies",
+    "source": "/topics/the-godfather",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Wizard of Oz",
+    "image": "/questions/371f929220e66d52.jpg",
+    "clue": "Which 1939 film changed the silver shoes in L. Frank Baum’s book into ruby slippers for Judy Garland?",
+    "wrong_options": [
+      {
+        "name": "Spirited Away",
+        "image": "/questions/10b6a522ee721537.png"
+      },
+      {
+        "name": "Star Wars: A New Hope",
+        "image": "/questions/078c4b83ed2f7406.jpg"
+      }
+    ],
+    "fact": "The Wizard of Oz gave Dorothy glittering red shoes that stand out against the yellow road. A surviving pair is in the Smithsonian’s National Museum of American History.",
+    "category": "Movies",
+    "source": "/topics/the-wizard-of-oz",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Titanic",
+    "image": "/questions/b009ee8a6e22c017.jpg",
+    "clue": "Which film uses a portrait recovered from a shipwreck to introduce an elderly Rose and her memories of 1912?",
+    "wrong_options": [
+      {
+        "name": "Casablanca",
+        "image": "/questions/17b045fcce4ddedd.jpg"
+      },
+      {
+        "name": "Jaws",
+        "image": "/questions/76bb69200b2ed462.jpg"
+      }
+    ],
+    "fact": "Titanic begins with a modern search for a diamond. Rose recognizes herself in a recovered drawing, turning a treasure hunt into a survivor’s account.",
+    "category": "Movies",
+    "source": "/topics/titanic",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Breaking Bad",
+    "image": "/questions/ba99913008b81591.png",
+    "clue": "On which drama did Bryan Cranston land a whole pizza on a garage roof on his first take?",
+    "wrong_options": [
+      {
+        "name": "The Sopranos",
+        "image": "/questions/800c76bcefc26204.png"
+      },
+      {
+        "name": "The Office",
+        "image": "/questions/b3770f2d6117fd1d.jpg"
+      }
+    ],
+    "fact": "In Breaking Bad, Walter White flings the pizza in frustration. Cranston’s throw worked so well that the crew could use the first attempt.",
+    "category": "TV Series",
+    "source": "/topics/breaking-bad",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Doctor Who",
+    "image": "/questions/ec05c8f39365f8ce.png",
+    "clue": "Which science-fiction series introduced the Weeping Angels, statues that can move when nobody sees them, in an episode called “Blink”?",
+    "wrong_options": [
+      {
+        "name": "Stranger Things",
+        "image": "/questions/2532508d370b497d.png"
+      },
+      {
+        "name": "Game of Thrones",
+        "image": "/questions/03f4756660349eba.jpg"
+      }
+    ],
+    "fact": "Doctor Who turns a blink into a moment of danger. Sally Sparrow has to work out how to survive creatures she can stop simply by looking at them.",
+    "category": "TV Series",
+    "source": "/topics/doctor-who",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Friends",
+    "image": "/questions/794ae15b6e0acf5b.png",
+    "clue": "On which sitcom does Ross keep shouting “Pivot!” while Rachel and Chandler help him carry a couch up a narrow staircase?",
+    "wrong_options": [
+      {
+        "name": "Seinfeld",
+        "image": "/questions/4d9ad2a8e4a002d5.png"
+      },
+      {
+        "name": "The Office",
+        "image": "/questions/b3770f2d6117fd1d.jpg"
+      }
+    ],
+    "fact": "In Friends, Ross hopes to save the delivery fee. A bend in the stairs turns his plan into a problem that three people and a lot of shouting cannot solve.",
+    "category": "TV Series",
+    "source": "/topics/friends",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Game of Thrones",
+    "image": "/questions/03f4756660349eba.jpg",
+    "clue": "Which fantasy drama uses a changing clockwork map in its opening credits to guide viewers between places such as Winterfell and King’s Landing?",
+    "wrong_options": [
+      {
+        "name": "Doctor Who",
+        "image": "/questions/ec05c8f39365f8ce.png"
+      },
+      {
+        "name": "Stranger Things",
+        "image": "/questions/2532508d370b497d.png"
+      }
+    ],
+    "fact": "Game of Thrones turns its titles into a geography lesson. The designers made different routes through a mechanical world to orient viewers as the story changed locations.",
+    "category": "TV Series",
+    "source": "/topics/game-of-thrones",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Seinfeld",
+    "image": "/questions/4d9ad2a8e4a002d5.png",
+    "clue": "In which sitcom does Jerry accidentally agree to wear a ruffled pirate-style shirt on the Today show after failing to hear a quiet designer?",
+    "wrong_options": [
+      {
+        "name": "Friends",
+        "image": "/questions/794ae15b6e0acf5b.png"
+      },
+      {
+        "name": "The Office",
+        "image": "/questions/b3770f2d6117fd1d.jpg"
+      }
+    ],
+    "fact": "The “Puffy Shirt” from Seinfeld survives in the Smithsonian’s collection. A polite nod to someone Jerry cannot hear turns into a very public commitment.",
+    "category": "TV Series",
+    "source": "/topics/seinfeld",
+    "difficulty": "hard",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "Stranger Things",
+    "image": "/questions/2532508d370b497d.png",
+    "clue": "On which series does Joyce Byers paint an alphabet on her wall and hang Christmas lights so her missing son can spell out messages?",
+    "wrong_options": [
+      {
+        "name": "Doctor Who",
+        "image": "/questions/ec05c8f39365f8ce.png"
+      },
+      {
+        "name": "Game of Thrones",
+        "image": "/questions/03f4756660349eba.jpg"
+      }
+    ],
+    "fact": "Stranger Things turns the Byers living room into a communication device. Will can affect the lights from the Upside Down, and Joyce gives each signal a letter.",
+    "category": "TV Series",
+    "source": "/topics/stranger-things",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Crown",
+    "image": "/questions/19a986ec82ffad2e.webp",
+    "clue": "Which drama cast Claire Foy, Olivia Colman and Imelda Staunton in succession as the same British monarch?",
+    "wrong_options": [
+      {
+        "name": "Game of Thrones",
+        "image": "/questions/03f4756660349eba.jpg"
+      },
+      {
+        "name": "Doctor Who",
+        "image": "/questions/ec05c8f39365f8ce.png"
+      }
+    ],
+    "fact": "In The Crown, each actor portrayed Elizabeth II for two seasons. Recasting let the series jump through decades of her life and reign.",
+    "category": "TV Series",
+    "source": "/topics/the-crown",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Office",
+    "image": "/questions/b3770f2d6117fd1d.jpg",
+    "clue": "Which workplace comedy opens its American run with Dwight discovering that Jim has put his stapler inside a mound of gelatin?",
+    "wrong_options": [
+      {
+        "name": "Seinfeld",
+        "image": "/questions/4d9ad2a8e4a002d5.png"
+      },
+      {
+        "name": "Friends",
+        "image": "/questions/794ae15b6e0acf5b.png"
+      }
+    ],
+    "fact": "The Office introduces a whole working relationship with a desk prank. The American pilot adapted the gag from the original British series.",
+    "category": "TV Series",
+    "source": "/topics/the-office",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Simpsons",
+    "image": "/questions/d2a8604e0339fedd.png",
+    "clue": "Which animated sitcom often ends its opening sequence with a different visual joke as a family of five rushes to the couch?",
+    "wrong_options": [
+      {
+        "name": "Friends",
+        "image": "/questions/794ae15b6e0acf5b.png"
+      },
+      {
+        "name": "Seinfeld",
+        "image": "/questions/4d9ad2a8e4a002d5.png"
+      }
+    ],
+    "fact": "The Simpsons calls this a couch gag. The family’s familiar route through Springfield sets up a surprise in the last few seconds of the introduction.",
+    "category": "TV Series",
+    "source": "/topics/the-simpsons",
+    "difficulty": "easy",
+    "bankVersion": "topic-bank-v5"
+  },
+  {
+    "name": "The Sopranos",
+    "image": "/questions/800c76bcefc26204.png",
+    "clue": "Which HBO drama begins with Tony telling a psychiatrist about a family of ducks that visited his swimming pool in New Jersey?",
+    "wrong_options": [
+      {
+        "name": "Breaking Bad",
+        "image": "/questions/ba99913008b81591.png"
+      },
+      {
+        "name": "The Crown",
+        "image": "/questions/19a986ec82ffad2e.webp"
+      }
+    ],
+    "fact": "In The Sopranos, the ducks’ departure helps Dr. Melfi draw out Tony’s fear of losing his own family. A backyard memory gives him a way to talk about a panic attack.",
+    "category": "TV Series",
+    "source": "/topics/the-sopranos",
+    "difficulty": "medium",
+    "bankVersion": "topic-bank-v5"
   }
 ]

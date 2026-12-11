@@ -2,7 +2,7 @@
 title: Industrial Revolution
 era: circa 1760–1840 in Britain
 summary: "Follow a strand of cotton from household spinning to the factory floor, and see how mechanization changed work, trade, and the law."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,3 +26,7 @@ The 1833 Factory Act set minimum ages and working-hour limits for children in co
 ## Read the two kinds of evidence together
 
 Open the photograph of the 1775 water frame and the 1836 inspector’s report. Find a task the machine could do repeatedly, then identify a task that still depended on people. Finally, ask what the photograph can tell you about daily working hours. The machine explains how output grew. To understand what that growth meant for workers, you need records of what happened on the factory floor.
+
+## What a station added to a mill
+
+Consider the journey after a bolt of cloth left the factory. In 1830 the Liverpool and Manchester Railway connected the manufacturing district with a seaport. At its Manchester end, Liverpool Road had facilities for passengers and freight. A factory could make cloth more quickly, but its owners still needed predictable ways to receive raw cotton and ship finished goods. [Science and Industry Museum on the railway](https://blog.scienceandindustrymuseum.org.uk/seg-if-these-walls-could-talk/)

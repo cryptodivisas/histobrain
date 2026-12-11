@@ -2,6 +2,7 @@
 title: The Simpsons
 era: 1989–present
 summary: Long-running animated sitcom using the Simpson family and Springfield to satirize American life, media, politics, and family.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Episodes typically begin with a family or community problem that can branch into
 ## Impact / Legacy
 
 The show influenced animated comedy, television writing, vocabulary, and public satire. Its earlier seasons are especially celebrated for balancing absurd jokes with recognizable family emotion. Its extraordinary longevity has also made it a record of changing technology, politics, and television itself.
+
+## A joke made of expectations
+
+After a few episodes, viewers know exactly where the family should end up. That makes the couch a useful starting point for experiments. A change in size, an unexpected visitor or an entirely different animation style can get a laugh without a line of dialogue. The unchanging trip home supplies the setup, leaving the animators free to change the punch line. [TIME’s collection of opening gags](https://time.com/3478570/simpsons-couch-gag-video/)
 
 ## Did You Know?
 

@@ -2,6 +2,7 @@
 title: Johann Sebastian Bach
 era: 1685–1750
 summary: German Baroque composer renowned for counterpoint, sacred music, keyboard works, and lasting technical influence.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Bach’s music is defined by disciplined architecture and expressive detail. In 
 ## Impact / Legacy
 
 Bach’s reputation as a composer grew dramatically in the nineteenth century, particularly after Felix Mendelssohn promoted the *St. Matthew Passion*. His work became foundational for the study of harmony and counterpoint and influenced composers from Mozart and Beethoven to jazz musicians and modern arrangers.
+
+## A comedy for coffee drinkers
+
+Around 1734 Bach turned a fashionable drink into a family quarrel. In the Coffee Cantata a father tries to persuade his daughter Liesgen to give up coffee. She has ideas of her own about the terms of a future marriage. Imagine hearing this miniature drama at Café Zimmermann in Leipzig, where Bach directed concerts and customers could order the disputed drink. [Netherlands Bach Society on the Coffee Cantata](https://www.bachvereniging.nl/en/bwv/bwv-211)
 
 ## Did You Know?
 

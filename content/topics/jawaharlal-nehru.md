@@ -2,6 +2,7 @@
 title: Jawaharlal Nehru
 era: 1889–1964
 summary: Indian independence leader and first prime minister of India, central to building the modern Indian state.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Nehru became a close associate of Mahatma Gandhi, though the two men sometimes d
 ## Prime Minister and Legacy
 
 As India’s first prime minister, Nehru helped establish parliamentary democracy, expand higher education, and promote scientific and industrial development. He supported a mixed economy and became a major voice in the Non-Aligned Movement during the Cold War. Critics argue that some of his economic and foreign policy decisions had long-term costs, but his importance in building India’s institutions remains immense.
+
+## A history lesson sent through the post
+
+In 1928 ten-year-old Indira spent the summer in Mussoorie while Nehru stayed in Allahabad. His letters asked her to consider what rocks, landscapes and living things might tell her about the distant past. Published as *Letters from a Father to His Daughter*, the correspondence began with the history of the Earth rather than the lives of rulers. [Penguin’s edition of the letters](https://www.penguin.co.in/book/letters-from-a-father-to-his-daughter-2/)
 
 ## Did You Know?
 

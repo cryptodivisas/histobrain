@@ -2,6 +2,7 @@
 title: Taj Mahal
 era: 1632–1653
 summary: Iconic white marble mausoleum in India, built by Emperor Shah Jahan as a symbol of love and a masterpiece of Mughal architecture.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -28,6 +29,10 @@ The structure is built primarily from white marble and features intricate carvin
 ## Impact / Legacy
 
 Today, the Taj Mahal is considered one of the New Seven Wonders of the World and remains a global symbol of love and devotion. It is also a major cultural and economic asset for India, drawing millions of tourists annually. Its design continues to influence architecture and art worldwide.
+
+## Two ways to make a flower
+
+Look first at the floral borders around the panels. Tiny pieces of colored stone fit into recesses in the marble to create petals and stems. In the relief panels the pattern comes from the marble itself: some parts project farther than others and cast shadows. The two treatments respond differently as daylight changes. [UNESCO’s guide to the Taj Mahal](https://whc.unesco.org/en/list/252)
 
 ## Did You Know?
 - The Taj Mahal changes color depending on the time of day—pinkish in the morning, white at noon, and golden at sunset.

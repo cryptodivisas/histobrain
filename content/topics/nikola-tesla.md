@@ -2,6 +2,7 @@
 title: Nikola Tesla
 era: 1856–1943
 summary: Inventor and electrical engineer whose work on alternating current systems transformed modern power distribution.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Tesla became famous for advancing AC technology, which proved far more practical
 ## Legacy
 
 During his later years, Tesla struggled financially and did not always receive full recognition for his work. However, his reputation grew dramatically after his death. Today he is celebrated as a symbol of scientific creativity, bold invention, and technological foresight. His name survives in the tesla, a unit of magnetic flux density, and in popular culture as shorthand for visionary genius.
+
+## A boat with no one aboard
+
+At Madison Square Garden in 1898, visitors saw a miniature boat change direction at a distance. Tesla used radio signals to control its movement. The exhibition made a distinction visible: sending instructions to a machine is a different problem from supplying the energy that moves it. The little craft carried its own power aboard. [PBS on Tesla’s remote control](https://www.pbs.org/tesla/ins/lab_remotec.html)
 
 ## Did You Know?
 

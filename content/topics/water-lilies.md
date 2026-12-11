@@ -2,7 +2,7 @@
 title: Water Lilies
 era: 1890s–1920s
 summary: "Compare Monet’s large Water Lilies panels in Paris and New York to see how the pond and the room both shape the viewing experience."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Where is the horizon?
@@ -15,4 +15,4 @@ At the Musée de l’Orangerie, eight large decorative compositions occupy two o
 
 ## Compare the Paris rooms with a New York triptych
 
-MoMA’s *Water Lilies*, dated 1914–26, consists of three panels. Start at one side and track a color or reflection across an adjoining panel. What continues across the join, and what changes? Then imagine making the same comparison in Paris, where the room has a curve and you have to turn your body. The New York work makes its panels legible within one long view. The Paris installation extends the act of looking around the room. Both ask for more time than a small reproduction suggests. [Museum of Modern Art, Water Lilies](https://www.moma.org/collection/works/80220)
+MoMA’s *Water Lilies*, dated 1914–26, consists of three panels. Start at one side and track a color or reflection across an adjoining panel. What continues across the join, and what changes? Then imagine making the same comparison in Paris, where the room has a curve and you have to turn your body. The New York work makes its panels legible within one long view. The Paris installation extends the act of looking around the room. To compare the two experiences, notice how far you can follow a reflection before the edge of the canvas interrupts it. Both ask for more time than a small reproduction suggests. [Museum of Modern Art, Water Lilies](https://www.moma.org/collection/works/80220)

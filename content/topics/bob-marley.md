@@ -2,6 +2,7 @@
 title: Bob Marley
 era: 1945–1981
 summary: Jamaican singer-songwriter who brought reggae and Rastafari-inspired messages of resistance, unity, and hope to a global audience.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Marley’s music rests on reggae’s offbeat guitar and keyboard accents, promin
 ## Impact / Legacy
 
 Marley helped turn a Jamaican musical form into a global language of resistance and solidarity. He also introduced many listeners to Rastafari and Pan-African ideas. His image and songs have sometimes been simplified into symbols of relaxation, but the recordings preserve a sharper message about justice and human dignity.
+
+## A handshake in Kingston
+
+In April 1978, Marley returned to a Jamaican stage for the One Love Peace Concert. During “Jamming” he called Prime Minister Michael Manley and opposition leader Edward Seaga forward and held their hands together overhead. The image is easy to mistake for the end of the story. The men remained political rivals, and a concert could not end the violence dividing neighborhoods. [Bob Marley’s official biography](https://www.bobmarley.com/history/)
 
 ## Did You Know?
 

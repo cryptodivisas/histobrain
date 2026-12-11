@@ -2,6 +2,7 @@
 title: Epic of Gilgamesh
 era: c. 2100 BCE
 summary: One of the world’s oldest surviving literary works, the Epic of Gilgamesh explores kingship, friendship, and mortality in ancient Mesopotamia.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -29,6 +30,10 @@ This part of the epic contains some of its most enduring themes: friendship, fam
 The *Epic of Gilgamesh* is essential to the study of ancient literature, religion, and history. It preserves early Mesopotamian ideas about kingship, where rulers were expected to be strong yet just, and where the gods remained deeply involved in human affairs. The poem also provides insight into urban identity, especially through its emphasis on the walls and grandeur of Uruk.
 
 Its flood narrative has attracted particular attention because it parallels later stories in the Hebrew Bible, though it comes from an older Mesopotamian tradition. More broadly, the epic has influenced modern scholarship, comparative mythology, and world literature courses. Today, it is widely read as a landmark text because its questions about loss, ambition, and death still feel strikingly human.
+
+## The birds in the flood account
+
+In the flood story Utnapishtim releases a dove, a swallow and a raven to find out whether the waters have receded. The first two return. The raven finds food and stays away. The episode belongs to a story told inside the larger narrative: the king has traveled to hear how one human survived disaster and received an extraordinary gift. [British Museum magazine on the Flood Tablet](https://www.britishmuseum.org/sites/default/files/2020-11/British_Museum_Magazine_Autumn2020_reducedsize.pdf#page=10)
 
 ## Did You Know?
 

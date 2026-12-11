@@ -2,13 +2,14 @@
 title: Fall of the Berlin Wall
 era: 1989
 summary: Historic event marking the collapse of the Berlin Wall and the end of Cold War division in Germany.
+updatedAt: "2026-12-10"
 ---
 
 
 
 ## Overview
 
-The fall of the Berlin Wall on November 9, 1989, marked a turning point in world history. It symbolized the collapse of communist control in Eastern Europe and the beginning of the end of the Cold War. The event led directly to the reunification of Germany.
+The fall of the Berlin Wall on November 9, 1989, marked a turning point in world history. It symbolized the collapse of communist control in Eastern Europe and the beginning of the end of the Cold War. Opening the border and unifying the two German states were separate events, nearly eleven months apart.
 
 ## Background
 
@@ -20,15 +21,19 @@ In 1989, political changes and public protests across Eastern Europe weakened co
 
 ## Impact
 
-The fall of the wall led to German reunification in 1990. It also accelerated the collapse of communist regimes across Eastern Europe and reshaped global politics.
+On October 3, 1990, the German Democratic Republic joined the Federal Republic of Germany. It also accelerated the collapse of communist regimes across Eastern Europe and reshaped global politics.
 
 ## Legacy
 
-Today, the fall of the Berlin Wall is remembered as a symbol of freedom and unity. It marked the end of one of the most tense periods in modern history.
+Today, the fall of the Berlin Wall is remembered as a symbol of freedom and unity. It marked the end of one of the tensest periods in modern history.
+
+## One crossing, three different clocks
+
+The television audience, the officials drafting the travel rules and the guards at the checkpoints were working to different timetables. At a press conference on November 9, Günter Schabowski gave listeners reason to believe the change applied immediately. People arrived at Bornholmer Strasse expecting to cross, but officers there had no workable instructions for the crowds. Late that evening the checkpoint opened. Other crossings followed. Photographs of people standing on the concrete can obscure the order of events: the frontier became passable long before demolition crews removed most of the barrier. [Berlin’s history of the Bornholmer Strasse crossing](https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php)
 
 ## Did You Know?
 
-- The wall fell without a single official order.  
+- Bornholmer Strasse was the first checkpoint to open that night.
 - People celebrated by breaking pieces of the wall.  
 - Germany reunified less than a year later.  
-- Parts of the wall remain as memorials.  
+- Parts of the wall remain as memorials.

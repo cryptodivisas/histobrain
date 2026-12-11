@@ -2,6 +2,7 @@
 title: The Persistence of Memory
 era: 1931
 summary: Surrealist painting by Salvador Dalí of melting pocket watches in a barren Catalan landscape, one of the most recognizable modern artworks.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -20,6 +21,10 @@ Dalí painted *The Persistence of Memory* in a single afternoon in August 1931, 
 ## Legacy
 
 The painting became instantly iconic on its first public showing at the Pierre Colle Gallery in Paris in 1931, and its reputation only grew after it entered MoMA's collection in 1934. It has been referenced, parodied, and reproduced countless times — on everything from album covers to coffee mugs — and it is often used as shorthand for Surrealism itself. Dalí returned to the composition in 1954 with *The Disintegration of the Persistence of Memory*, in which the watches and landscape are broken into floating building blocks, a deliberate response to the atomic age. The original, however, remains his best-known work and one of the defining images of modernist art.
+
+## A small painting with a distant horizon
+
+MoMA lists the picture at just over nine inches high. The precise edges of the cliffs make the distance seem enormous beside the soft objects close to us. Try covering the foreground: the coastline could almost belong to an ordinary view of Catalonia. Uncover it, and even the hardness of metal becomes uncertain. [MoMA’s collection record](https://www.moma.org/collection/works/79018)
 
 ## Did You Know?
 

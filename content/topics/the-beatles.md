@@ -2,11 +2,12 @@
 title: The Beatles
 era: 1960–1970
 summary: Liverpool rock band whose songwriting, recording experiments, and global popularity reshaped modern popular music.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
 
-The Beatles were an English rock band formed in Liverpool by John Lennon, Paul McCartney, George Harrison, and Ringo Starr. During the 1960s they developed from a hard-working live act into a studio-focused group whose songwriting and recordings changed popular music. Their combination of memorable songs, distinctive personalities, and constant experimentation produced worldwide cultural influence.
+The Beatles formed in Liverpool in 1960. John Lennon, Paul McCartney and George Harrison played with drummer Pete Best before Ringo Starr replaced him in August 1962. During the 1960s they developed from a hard-working live act into a studio-focused group whose songwriting and recordings changed popular music. Their combination of memorable songs, distinctive personalities, and constant experimentation produced worldwide cultural influence.
 
 ## Key Facts
 
@@ -26,6 +27,10 @@ Lennon and McCartney formed the central songwriting partnership, while Harrison 
 ## Impact / Legacy
 
 The Beatles helped establish the album as a unified artistic statement and expanded the creative authority of performers who wrote their own material. Their catalog remains commercially successful and continues to influence rock, pop, recording practice, fashion, and youth culture.
+
+## An audience on the pavement
+
+On January 30, 1969, the musicians took their equipment up to the roof of Apple’s Savile Row headquarters in London. Billy Preston joined them on keyboards. Film crews captured people looking up from the street as well as the players above. The group had stopped touring in 1966, but this unexpected lunchtime appearance gave them one last public performance together. [The Beatles’ rooftop concert archive](https://www.thebeatles.com/celebrating-beatles-rooftop-performance)
 
 ## Did You Know?
 

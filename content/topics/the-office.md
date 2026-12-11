@@ -2,6 +2,7 @@
 title: The Office
 era: 2005–2013
 summary: American workplace mockumentary that finds comedy and humanity among the employees of Dunder Mifflin’s Scranton branch.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ The mockumentary format uses handheld cameras, zooms, glances toward the lens, a
 ## Impact / Legacy
 
 The show helped popularize single-camera mockumentary comedy on American television and influenced series such as *Parks and Recreation* and *Modern Family*. Streaming introduced it to new audiences, turning background characters, brief reactions, and individual scenes into widely shared online references.
+
+## What the stapler tells us
+
+In the American pilot, Dwight discovers his stapler suspended in gelatin. Jim is nearby, calmly eating some. The documentary camera can look from the object to the faces around it, leaving the viewer to connect the clues. Dwight expects a manager to enforce a rule. Jim already knows how to turn the complaint itself into the next part of the joke. [Office Ladies discussion of the pilot](https://officeladies.com/transcript-ep-001-the-pilot)
 
 ## Did You Know?
 

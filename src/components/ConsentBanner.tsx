@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   CONSENT_CHANGE_EVENT,
@@ -13,6 +13,23 @@ export default function ConsentBanner() {
   // null = still checking, "hidden" = already decided / not to show,
   // "visible" = show the banner.
   const [state, setState] = useState<null | "hidden" | "visible">(null);
+  const banner = useRef<HTMLDivElement>(null);
+
+  // Reserve the actual banner height for floating controls, including at high zoom.
+  useEffect(() => {
+    const element = banner.current;
+    if (!element) return;
+    const root = document.documentElement.style;
+    const observer = new ResizeObserver(() => {
+      const fixed = getComputedStyle(element).position === "fixed";
+      root.setProperty("--hb-consent-height", fixed ? element.offsetHeight + "px" : "0px");
+    });
+    observer.observe(element);
+    return () => {
+      observer.disconnect();
+      root.removeProperty("--hb-consent-height");
+    };
+  }, [state]);
 
   useEffect(() => {
     window.setTimeout(() => {
@@ -42,6 +59,8 @@ export default function ConsentBanner() {
 
   return (
     <div
+      ref={banner}
+      data-consent-banner=""
       role="dialog"
       aria-live="polite"
       aria-label="Cookie consent"

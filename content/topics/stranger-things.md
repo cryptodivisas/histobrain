@@ -1,7 +1,8 @@
 ---
 title: Stranger Things
-era: 2016–present
+era: 2016–2025
 summary: Science-fiction horror series about young friends confronting secret experiments and the supernatural threat of the Upside Down.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -25,7 +26,11 @@ The narrative separates characters into groups—children, teenagers, and adults
 
 ## Impact / Legacy
 
-The series became a major streaming-era phenomenon and helped popularize 1980s nostalgia in fashion, music, games, and screen entertainment. It revived interest in songs and products used in the story while making its young cast internationally recognizable.
+The [fifth and final season](https://media.netflix.com/en/only-on-netflix/80057281) concluded on December 31, 2025, in the United States. The series became a major streaming-era phenomenon and helped popularize 1980s nostalgia in fashion, music, games, and screen entertainment. It revived interest in songs and products used in the story while making its young cast internationally recognizable.
+
+## Turning a wall into a keyboard
+
+A light flickering in an empty room might mean a loose connection. Joyce realizes she can test another possibility by asking questions and watching for a response. Once she writes out the alphabet and strings up Christmas lights, Will can do more than answer yes or no. The viewer can read along, letter by letter, before Joyce says the message aloud. [Netflix’s first-season recap](https://www.netflix.com/tudum/articles/stranger-things-season-1-recap)
 
 ## Did You Know?
 

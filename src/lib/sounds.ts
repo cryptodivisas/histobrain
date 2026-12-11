@@ -1,18 +1,36 @@
 // Web Audio chiptune sound engine - no external assets.
 // All sounds are synthesized at runtime via oscillators + noise.
 
+import { useSyncExternalStore } from "react";
+
 let ctx: AudioContext | null = null;
 let muted = false;
-let initialized = false;
 
 const MUTE_KEY = "hb_muted";
+const MUTE_CHANGE = "hb:mute-change";
 
-export function initSound() {
-  if (initialized) return;
-  initialized = true;
-  if (typeof window === "undefined") return;
-  const stored = localStorage.getItem(MUTE_KEY);
-  muted = stored === "1";
+function subscribeMute(notify: () => void) {
+  try {
+    muted = localStorage.getItem(MUTE_KEY) === "1";
+  } catch {
+    // Keep the in-memory setting if browser storage is unavailable.
+  }
+  const onStorage = (event: StorageEvent) => {
+    if (event.key !== MUTE_KEY && event.key !== null) return;
+    muted = event.newValue === "1";
+    notify();
+  };
+  window.addEventListener(MUTE_CHANGE, notify);
+  window.addEventListener("storage", onStorage);
+  return () => {
+    window.removeEventListener(MUTE_CHANGE, notify);
+    window.removeEventListener("storage", onStorage);
+  };
+}
+
+// Both the game and the floating chat use the same SFX preference.
+export function useMuted() {
+  return useSyncExternalStore(subscribeMute, isMuted, () => false);
 }
 
 function getCtx(): AudioContext | null {
@@ -23,7 +41,11 @@ function getCtx(): AudioContext | null {
       (window as unknown as { webkitAudioContext: typeof AudioContext })
         .webkitAudioContext;
     if (!AC) return null;
-    ctx = new AC();
+    try {
+      ctx = new AC();
+    } catch {
+      return null;
+    }
   }
   // Safari/Chrome require resume after user gesture
   if (ctx.state === "suspended") {
@@ -39,7 +61,12 @@ export function isMuted() {
 export function setMuted(v: boolean) {
   muted = v;
   if (typeof window !== "undefined") {
-    localStorage.setItem(MUTE_KEY, v ? "1" : "0");
+    try {
+      localStorage.setItem(MUTE_KEY, v ? "1" : "0");
+    } catch {
+      // Muting still works for this visit.
+    }
+    window.dispatchEvent(new Event(MUTE_CHANGE));
   }
 }
 
@@ -120,6 +147,11 @@ function noise(durationSec: number, volume = 0.05) {
 // --- Public sound effects ---
 
 export const sfx = {
+  // Short, quiet UI effects so repeated chat turns stay unobtrusive.
+  chatOpen: () => tone(350, 0.115, { type: "triangle", volume: 0.055, endFreq: 1050, release: 0.085 }),
+  chatClose: () => tone(570, 0.09, { type: "sine", volume: 0.05, endFreq: 145, release: 0.075 }),
+  chatSend: () => noise(0.035, 0.023),
+  chatReply: () => tone(980, 0.085, { type: "sine", volume: 0.055, endFreq: 490, release: 0.075 }),
   hover: () => tone(880, 0.04, { type: "square", volume: 0.025 }),
   click: () =>
     tone(420, 0.07, {

@@ -1,36 +1,32 @@
 ---
 title: Emancipation Proclamation
-era: 1863
-summary: Presidential order by Abraham Lincoln declaring the freedom of enslaved people in Confederate states during the American Civil War.
+era: 1862–1863
+summary: "How Lincoln’s wartime order changed the purpose of the Civil War, where it applied and why a constitutional amendment still mattered."
+updatedAt: "2026-12-10"
 ---
-
-
 
 ## Overview
 
-The Emancipation Proclamation was issued by President Abraham Lincoln on January 1, 1863, during the American Civil War. It declared that enslaved people in Confederate-held territories were free. The document marked a turning point in the war and in U.S. history.
+On January 1, 1863, President Abraham Lincoln declared enslaved people in designated areas of the Confederacy free. A reader looking for a single sentence ending slavery across the United States will instead find a list of states and exceptions. Those place names explain both the power and the limits of the Emancipation Proclamation.
 
-## Key Facts
-- Issued: January 1, 1863
-- President: Abraham Lincoln
-- Context: American Civil War
-- Scope: Confederate states
-- Purpose: End slavery in rebelling regions
+## Why two dates appear
 
-## Background
+On September 22, 1862, shortly after the Battle of Antietam, Lincoln issued a preliminary announcement. It gave states in rebellion until the new year to return to the Union. The final proclamation identified the places still considered in rebellion on January 1. Lincoln invoked his authority as commander in chief during a war, rather than claiming a general presidential power to change state law.
 
-As the Civil War progressed, Lincoln sought to weaken the Confederacy and redefine the war’s purpose. The proclamation aimed to undermine the South’s labor system and add a moral cause to the Union effort.
+## Reading the exceptions on a map
 
-## Content
+Consider two people held in slavery on opposite sides of the Mississippi River. Someone in the state of Mississippi was covered by the order. Someone in the city of New Orleans, in one of the Louisiana parishes specifically exempted, was not. The loyal slaveholding border states were also outside its scope. The [National Archives transcript](https://www.archives.gov/milestone-documents/emancipation-proclamation) preserves the list in full.
 
-The order declared enslaved individuals in Confederate states to be free but did not immediately apply to border states or Union-held areas. It also allowed Black men to join the Union Army.
+Even where the order applied, the United States could not immediately enforce it everywhere. Enslaved people had already been escaping to Union lines and demanding protection. As Union forces advanced, more people could claim freedom under the order. News traveled unevenly, and enslavers resisted.
 
-## Impact / Legacy
+## How freedom changed the war
 
-The Emancipation Proclamation paved the way for the abolition of slavery in the United States. It shifted the war’s focus toward human freedom and justice, influencing the eventual passage of the 13th Amendment.
+The proclamation explicitly authorized the military to receive Black recruits. Men who had been denied freedom could now serve in the forces charged with securing it. Saving the Union and destroying slavery in the Confederacy became linked war aims.
+
+A permanent nationwide prohibition required another step. Ratified in December 1865, the [Thirteenth Amendment](https://www.archives.gov/milestone-documents/13th-amendment) abolished slavery and involuntary servitude throughout the United States, except as punishment for a crime after conviction.
 
 ## Did You Know?
-- It did not immediately free all enslaved people.
-- It transformed the Civil War into a fight against slavery.
-- Nearly 180,000 Black soldiers joined the Union Army.
-- It is considered one of Lincoln’s most important acts.
+
+- The preliminary and final proclamations were issued just over three months apart.
+- New Orleans appears by name in the final order.
+- Juneteenth commemorates the announcement of freedom in Galveston, Texas, on June 19, 1865.

@@ -2,6 +2,7 @@
 title: Apollo 11 Moon Landing
 era: July 1969
 summary: First crewed mission to land humans on the Moon, carrying Neil Armstrong, Buzz Aldrin, and Michael Collins to lunar orbit and back.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Apollo 11 launched from Kennedy Space Center in Florida on July 16, 1969, atop t
 ## Legacy
 
 The crew returned to Earth on July 24, splashing down in the Pacific Ocean. An estimated six hundred million people — about one-fifth of Earth's population at the time — watched the broadcast, making it the most-watched live event in history up to that point. Apollo 11's samples transformed our understanding of the Moon's origin, supporting the giant-impact hypothesis that the Moon formed from debris thrown off after a Mars-sized body struck early Earth. Five more successful lunar landings followed through 1972, but no human has returned to the Moon since. NASA's Artemis program, begun in the 2020s, aims to change that.
+
+## A precaution after splashdown
+
+A recovery photograph shows two very different containers aboard USS *Hornet* on July 24, 1969. One is the command module that carried the astronauts through reentry. The other is a trailer called the Mobile Quarantine Facility. It allowed the crew to travel in isolation while scientists considered whether material from the Moon posed any biological risk. [NASA’s recovery photograph](https://www.nasa.gov/image-article/apollo-11-aboard-uss-hornet/)
 
 ## Did You Know?
 

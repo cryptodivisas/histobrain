@@ -2,7 +2,7 @@
 title: Wolfgang Amadeus Mozart
 era: 1756–1791
 summary: "Hear how Mozart uses voices and shifting alliances to make the social conflict in The Marriage of Figaro audible."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## How to hear an argument in a Mozart opera
@@ -16,3 +16,7 @@ The opera premiered in Vienna in 1786. Lorenzo Da Ponte wrote the Italian libret
 ## Listen to the second-act finale in stages
 
 Start with the Count and Countess. Then notice how the scene changes as Susanna, Figaro, and still more characters take part. The finale builds by adding people with different information and competing goals. A revelation that helps one person can leave another scrambling to explain it. Follow one singer for a few lines, then listen to the whole ensemble. Mozart lets you hear a social situation from several perspectives at once. Plot tells you who has entered the room. The music shows how each entrance changes who has the upper hand. [Metropolitan Opera, Figaro educator guide](https://www.metopera.org/globalassets/discover/education/educator-guides/figaro/figaro.pdf)
+
+## Two authors of a stage comedy
+
+Lorenzo Da Ponte wrote the Italian words for The Marriage of Figaro, Don Giovanni and Così fan tutte. A busy ensemble shows why that partnership mattered. In a play, several people speaking at once can be hard to follow. Mozart could give each character a distinct musical line, so that an audience hears suspicion, confusion and delight building together as a scene unravels. [Metropolitan Opera on Lorenzo Da Ponte](https://www.metopera.org/learn/education/operatic-casanova/)

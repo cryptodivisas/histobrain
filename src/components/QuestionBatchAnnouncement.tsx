@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CONSENT_CHANGE_EVENT, readConsent } from "@/lib/consent";
 
-const STORAGE_KEY = "hb_announcement_90_questions_v1";
+const STORAGE_KEY = "hb_announcement_topic_bank_v5";
 const hf = { fontFamily: "var(--font-pixel-heading), monospace" };
 
 interface Props {
@@ -20,7 +20,7 @@ export default function QuestionBatchAnnouncement({ enabled, onPlay, onCategorie
     if (!enabled) return;
 
     const showIfNew = () => {
-      if (!readConsent()) return;
+      if (!readConsent() || document.querySelector("dialog[open]")) return;
       try {
         if (window.localStorage.getItem(STORAGE_KEY)) return;
       } catch {
@@ -95,7 +95,8 @@ export default function QuestionBatchAnnouncement({ enabled, onPlay, onCategorie
           NEW QUESTIONS
         </h2>
         <p id="batch-announcement-description" className="mt-4 text-base sm:text-xl leading-snug text-[var(--hb-muted)]">
-          We added 90 fresh questions to History Brain—10 in every category. Ready to see what you know?
+          Explore 90 topics, including 23 making their debut as correct answers.
+          Choose Learn More after each question to read the full story.
         </p>
 
         <div className="my-6 grid grid-cols-2 gap-2 text-left sm:gap-3">
@@ -115,7 +116,7 @@ export default function QuestionBatchAnnouncement({ enabled, onPlay, onCategorie
             onClick={() => { dismiss(); onPlay(); }}
             className="pixel-btn flex-1 text-xs! sm:text-sm!"
           >
-            &gt; PLAY A ROUND
+            &gt; PLAY 5 NEW QUESTIONS
           </button>
           <button
             type="button"

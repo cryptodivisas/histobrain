@@ -2,6 +2,7 @@
 title: Las Meninas
 era: 1656
 summary: Diego Velázquez’s Las Meninas is a landmark Baroque painting famed for its complex composition, court portraiture, and visual mystery.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -29,6 +30,10 @@ Another key feature is the painting’s layered spatial logic. The artist, the r
 *Las Meninas* has had a lasting influence on art history and modern visual culture. It was admired by later painters such as Francisco Goya and Édouard Manet, who saw in Velázquez a master of painterly freedom. In the 20th century, Pablo Picasso created an entire series of reinterpretations of *Las Meninas*, proving its continuing power as a source of experimentation.
 
 Scholars also value the work as a document of court life and as a statement about the status of the artist. Velázquez places himself prominently among the royals and attendants, suggesting that painting was an intellectual and noble profession. Today, *Las Meninas* remains a cornerstone of the Prado and a defining example of Spanish Baroque painting.
+
+## A portrait hidden inside a portrait
+
+Compare the bright rectangle of the open doorway with the smaller rectangle to its left. The doorway recedes into another space. The mirror instead brings the faces of Philip IV and Mariana of Austria into the room. The canvas turned away from us keeps its own contents hidden, leaving several plausible accounts of what the painter sees. [Smarthistory’s guide to the painting](https://smarthistory.org/diego-velazquez-las-meninas/)
 
 ## Did You Know?
 

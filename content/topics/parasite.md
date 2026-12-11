@@ -2,6 +2,7 @@
 title: Parasite
 era: 2019
 summary: Bong Joon Ho’s genre-shifting South Korean film about two families, economic inequality, hidden spaces, and social aspiration.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ The film repeatedly uses vertical movement to represent social position. The Par
 ## Impact / Legacy
 
 *Parasite* won the Palme d’Or at Cannes and four Academy Awards, including Best Picture and Best Director. Its success widened international attention to Korean cinema and demonstrated that a subtitled social thriller could become a global mainstream event.
+
+## Following the water downhill
+
+Production designer Lee Ha Jun and director Bong Joon Ho planned the houses around lines of sight and changes of level. A staircase can hide a listener or reveal a visitor before someone else notices. The storm extends that logic to a whole city. Follow the Kims downhill and the rain that spoiled a garden outing becomes water pouring into a home. [Architectural Digest interview with the filmmakers](https://www.architecturaldigest.com/story/bong-joon-ho-parasite-movie-set-design-interview)
 
 ## Did You Know?
 

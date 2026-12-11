@@ -2,6 +2,7 @@
 title: Frederick Douglass
 era: 1818–1895
 summary: American abolitionist, orator, writer, and statesman who escaped slavery and became one of the most influential voices of nineteenth-century America.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -24,6 +25,10 @@ During the Civil War, Douglass urged President Abraham Lincoln to allow Black me
 ## Legacy
 
 Douglass died in 1895 in Washington, D.C., shortly after delivering a speech at a women's rights meeting. His legacy is enormous. His writings are read in classrooms across the world, his arguments about the meaning of the Fourth of July remain touchstones of American political thought, and his life offered a living rebuttal to every proslavery defense of racial hierarchy.
+
+## A newspaper as a form of civic participation
+
+In Rochester, New York, Douglass began publishing *The North Star* in 1847. A speech reached the people in a hall on one occasion. A newspaper could carry an argument to another town, print objections in a later issue and connect readers who had never met. Editorial control also let a formerly enslaved writer decide which public questions deserved attention. [National Park Service chronology](https://www.nps.gov/frdo/learn/kidsyouth/chronology.htm)
 
 ## Did You Know?
 

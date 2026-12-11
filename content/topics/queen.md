@@ -2,6 +2,7 @@
 title: Queen
 era: 1970–present
 summary: British rock band known for Freddie Mercury’s theatrical voice, Brian May’s guitar sound, layered harmonies, and stadium anthems.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Queen built dense vocal harmonies by overdubbing Mercury, May, and Taylor. May�
 ## Impact / Legacy
 
 Queen’s recordings remain staples of radio, sport, theater, and public celebration. The band demonstrated that technically ambitious rock could also be direct and communal. Mercury’s commanding stage presence and openness as a performer made him an enduring cultural icon.
+
+## A sound made at home
+
+Long before the band could fill a stadium, Brian May and his father Harold set about building an electric guitar. For the neck they used mahogany salvaged from a fireplace. The Red Special stayed in use even when May could afford commercial alternatives. Its switches let him combine pickups in different ways, giving a single instrument several distinct voices on layered recordings. [Brian May recalls building the guitar](https://www.guitarworld.com/artists/guitarists/brian-may-if-he-never-made-the-red-special)
 
 ## Did You Know?
 

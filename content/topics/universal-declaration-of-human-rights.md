@@ -2,6 +2,7 @@
 title: Universal Declaration of Human Rights
 era: 1948
 summary: Adopted by the United Nations in 1948, the Universal Declaration of Human Rights set a global standard for basic rights and freedoms.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -31,6 +32,10 @@ The UDHR had a lasting global impact. It inspired later binding agreements, incl
 The declaration also shaped anti-colonial movements, civil rights campaigns, women’s rights advocacy, and efforts to protect refugees and minorities. Courts and lawmakers continue to cite it as a source of authority and guidance. While many governments have violated its principles, the UDHR remains a powerful benchmark for justice and accountability.
 
 Its influence extends beyond law. Every year, **Human Rights Day** is observed on **10 December**, marking the anniversary of its adoption and reinforcing its continuing relevance in global debates over freedom, equality, and human dignity.
+
+## A change in the first sentence
+
+The United Nations credits Indian delegate Hansa Mehta with helping replace a reference to men with wording that explicitly embraces all human beings. Some readers might have taken the earlier phrase to include everyone. Others could have read it literally. The choice of a subject for the first sentence mattered to a document meant to apply across legal traditions and languages. [United Nations history and text of the declaration](https://www.un.org/en/about-us/universal-declaration-of-human-rights)
 
 ## Did You Know?
 

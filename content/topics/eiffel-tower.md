@@ -2,6 +2,7 @@
 title: Eiffel Tower
 era: 1887–1889
 summary: Wrought-iron lattice tower in Paris built for the 1889 World's Fair and now one of the most recognized landmarks in the world.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Many Parisian artists and intellectuals loathed the tower before it was built. A
 ## Legacy
 
 The Eiffel Tower remained the world's tallest structure until the Chrysler Building was completed in 1930. Today it is repainted roughly every seven years, uses more than sixty tons of paint each cycle, and receives around six million visitors annually. It has inspired copies and tributes worldwide, from Las Vegas to Tianjin, and it remains a working broadcast tower for radio and television. For many visitors, the night-time light show on the hour — twenty thousand bulbs sparkling for five minutes — is as iconic as the silhouette itself.
+
+## Why paint a single structure five colors?
+
+Look up through the lattice and the background changes from nearby buildings to bright sky. In 1899 the painters used five shades, darkest at ground level and palest at the top. Later, a three-tone brown scheme applied a similar principle. Paint did two jobs: it protected exposed iron and made the structure look more uniform from the street. [Eiffel Tower painting history](https://www.toureiffel.paris/en/the-monument/painting-eiffel-tower)
 
 ## Did You Know?
 

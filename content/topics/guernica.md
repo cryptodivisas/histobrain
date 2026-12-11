@@ -2,6 +2,7 @@
 title: Guernica
 era: 1937
 summary: Pablo Picasso's Guernica transformed the bombing of a Basque town into one of the 20th century's most powerful anti-war artworks.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -31,6 +32,10 @@ After the Spanish Civil War, Picasso insisted that *Guernica* should not return 
 *Guernica* endures because it links a specific historical event to a timeless human message. It is often referenced in discussions of war crimes, aerial bombing, propaganda, and the role of art in political witness. The painting has appeared in textbooks, protests, documentaries, and public debates around the world.
 
 Its continued relevance lies in its refusal to glorify conflict. Instead, Picasso centered pain, vulnerability, and destruction. As a result, *Guernica* remains a defining example of how modern art can shape historical memory and speak across generations.
+
+## Seeing the mural in a pavilion
+
+Today a visitor can give the painting an entire room’s worth of attention. At the Paris exposition it belonged to a national pavilion, alongside exhibits about Spain during a civil war. The immense black, white and gray surface had to address people moving through a public building. That setting helps explain both its scale and its immediate visual contrasts. [Museo Reina Sofía on the Paris commission](https://www.museoreinasofia.es/en/collections/artwork/guernica-0/)
 
 ## Did You Know?
 

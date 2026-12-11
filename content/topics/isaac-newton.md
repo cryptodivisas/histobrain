@@ -2,6 +2,7 @@
 title: Isaac Newton
 era: 1643–1727
 summary: English mathematician and physicist whose laws of motion and gravitation transformed science and mathematics.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Newton’s most famous work is the formulation of the three laws of motion and t
 ## Legacy
 
 Newton’s book *Philosophiæ Naturalis Principia Mathematica*, usually called the *Principia*, is one of the most important scientific works ever written. His methods helped establish a new model of science based on mathematics, experiment, and universal law. Although later physics, especially Einstein’s, revised parts of Newtonian theory, Newton remains one of the towering intellectual figures in world history.
+
+## A second career at the Mint
+
+In 1696 Newton moved from Cambridge to London to become Warden of the Royal Mint. Coins had lost silver through ordinary wear and deliberate clipping. The Great Recoinage called for replacing them on an enormous scale. His duties included investigating counterfeiters and gathering evidence. He became Master of the Mint in 1699, a job he kept until his death. [Royal Mint Museum biography](https://www.royalmintmuseum.org.uk/journal/people/isaac-newton)
 
 ## Did You Know?
 

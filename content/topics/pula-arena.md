@@ -2,7 +2,7 @@
 title: Pula Arena
 era: "Roman imperial period"
 summary: "Read the arches, stair towers, and hillside of Pula’s Roman amphitheater to see how the building handled a crowd."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## How to read Pula Arena from the outside
@@ -11,7 +11,7 @@ The Roman amphitheater in Pula, Croatia, once stood beyond the walls of the Roma
 
 ## The hillside explains the missing levels
 
-Look at photographs of the building from opposite sides. On lower ground the outer wall needs more height to reach the top of the seating, while on the uphill side only the upper levels are visible. A drawing that treats the two sides as mirror images would miss how the builders used the terrain. The outer arches form a repeated rhythm, but the larger openings on the main axis identify the principal entrances. The four rectangular towers are another clue: the museum identifies them as stair towers, with cisterns at the top. Different forms tell you where different jobs were done.
+Look at photographs of the building from opposite sides. On lower ground the outer wall needs more height to reach the top of the seating, while on the uphill side only the upper levels are visible. A drawing that treats the two sides as mirror images would miss how the builders used the terrain. The outer arches form a repeated rhythm, but the larger openings on the main axis identify the principal entrances. The four rectangular towers are another clue: the museum identifies them as towers housing wooden stairs, with cisterns at the top. Different forms tell you where different jobs were done.
 
 ## Two routes through one building
 

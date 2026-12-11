@@ -2,6 +2,7 @@
 title: Elvis Presley
 era: 1935–1977
 summary: American singer and actor whose blend of country, blues, gospel, and rhythm and blues helped popularize rock and roll.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Presley drew from gospel quartets, country singing, blues, and rhythm and blues.
 ## Impact / Legacy
 
 Presley became one of the first truly global rock stars and changed music, fashion, film, and celebrity marketing. His career also remains part of a larger discussion about race and the music industry, because Black artists who shaped rock and roll often received less promotion and financial reward.
+
+## A concert with more than one date
+
+An album sleeve and a television listing can give different dates for Aloha from Hawaii. Presley performed a rehearsal concert in Honolulu on January 12, 1973, and the satellite show on January 14. A later U.S. television version included additional material. Recording, transmitting and watching the program were three different events, even in the age of live satellite television. [Official concert and recording history](https://www.elvisthemusic.com/music/elvis-aloha-from-hawaii-via-satellite-50th-anniversary-edition/)
 
 ## Did You Know?
 

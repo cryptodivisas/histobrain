@@ -2,6 +2,7 @@
 title: Nighthawks
 era: 1942
 summary: Edward Hopper's Nighthawks is a landmark 1942 painting that captures urban isolation in a brightly lit late-night diner.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -33,6 +34,10 @@ The legacy of *Nighthawks* extends far beyond the museum world. It has become a 
 Its influence can also be seen in film, photography, and popular culture. Directors and designers have echoed its framing and mood, especially in works that emphasize urban quiet, introspection, or suspense. The painting’s pared-down setting allows viewers to project many narratives onto it, which helps explain its lasting appeal.
 
 Art historians continue to debate whether *Nighthawks* should be read mainly as a wartime image, a study of modern isolation, or a broader meditation on human distance. Its openness to interpretation is part of what keeps it relevant.
+
+## Try to find the door
+
+Trace the pavement around the curved pane of glass. You can follow the line of stools and count the people, but there is no visible street entrance to the diner. Hopper gives the viewer the unusually clear sightline of a shop window while withholding the ordinary path a customer would take inside. [Art Institute of Chicago on Nighthawks](https://archive.artic.edu/hopper/artwork/111628)
 
 ## Did You Know?
 

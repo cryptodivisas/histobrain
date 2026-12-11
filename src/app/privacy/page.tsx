@@ -76,6 +76,11 @@ export default function PrivacyPage() {
                 No account, email, or login is required.
               </li>
               <li>
+                Brainy matches your messages to game help and public topic
+                summaries in your browser. The chat does not send your
+                messages to a server or save them after you close it.
+              </li>
+              <li>
                 You can clear game progress via{" "}
                 <strong>CFG → Reset Progress</strong> in the app, or by
                 clearing your browser&apos;s site data.

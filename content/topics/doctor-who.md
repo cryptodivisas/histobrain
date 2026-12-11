@@ -2,6 +2,7 @@
 title: Doctor Who
 era: 1963–present
 summary: British science-fiction series about the Doctor, a regenerating alien who travels through time and space in the TARDIS.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Regeneration makes change part of the premise: each Doctor has a different perso
 ## Impact / Legacy
 
 *Doctor Who* became a durable part of British culture and one of television’s longest-running science-fiction properties. Its flexible format survives changing casts, budgets, audiences, and production styles. The series is particularly known for turning limited resources into memorable ideas and monsters.
+
+## How a still statue can give chase
+
+In the 2007 episode “Blink,” Sally Sparrow encounters figures that look like stone angels. Observation freezes them in place. Each cut away from a statue gives it a chance to get closer, so an editor can create a chase with a succession of motionless figures. The rule also gives the audience an uncomfortable part to play: try watching the scene without blinking. [BBC’s history of the Weeping Angels](https://www.doctorwho.tv/news-and-features/a-brief-history-of-the-weeping-angels)
 
 ## Did You Know?
 

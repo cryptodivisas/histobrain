@@ -2,7 +2,7 @@
 title: Parthenon
 era: 447–432 BC
 summary: "Learn where the Parthenon’s pediments, metopes, and frieze originally sat, then see how the Acropolis Museum preserves their relationship."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Why the sculptures look different in different places
@@ -18,3 +18,7 @@ The **metopes** were separate rectangular panels on the exterior. The divisions 
 ## Reconstruct the position before interpreting the detail
 
 In the museum, the central structure of the Parthenon Gallery follows the orientation and dimensions of the original temple’s inner building. Surviving sculptures appear beside casts where appropriate, and many pieces of the original decoration are held elsewhere. Use the gallery plan to place a fragment before looking more closely. Was it carved for a long procession or for a triangular corner? That question gives even a fragment of drapery a job to do. The architectural setting tells you part of the story that an isolated picture of the marble cannot.
+
+## Two systems of decoration
+
+The row of separate sculpted panels above the outer columns belongs to the Doric design. Farther inside, an Ionic frieze runs continuously around the upper walls of the inner building. A visitor walking between the columns would have seen the procession in sections, with a very different view from the one offered by a modern gallery.

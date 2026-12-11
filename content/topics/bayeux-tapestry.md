@@ -2,6 +2,7 @@
 title: Bayeux Tapestry
 era: c. 1070s
 summary: An 11th-century embroidered cloth that depicts the Norman Conquest and remains a key source for medieval history.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -31,6 +32,10 @@ The Bayeux Tapestry is invaluable because it offers a near-contemporary account 
 Its survival is remarkable. Over centuries, it was moved, rolled, displayed, and protected during times of conflict, including the French Revolution and World War II. Today, it remains a cornerstone of medieval studies and a powerful example of how visual storytelling shaped historical memory.
 
 The Bayeux Tapestry also continues to influence modern culture. It has inspired books, documentaries, museum exhibitions, and artistic reinterpretations. For both scholars and general audiences, it remains one of the clearest windows into the 11th-century world.
+
+## Reading the seams
+
+The linen ground consists of nine panels joined together. The colored wool sits on that prepared surface, so the hands that made the pictures could work independently of the weaving of the cloth. That construction distinguishes embroidery from tapestry weaving, in which the colored threads form the image as the textile itself is made. [Bayeux Museum on the embroidery](https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/tapestry-or-embroidery/)
 
 ## Did You Know?
 

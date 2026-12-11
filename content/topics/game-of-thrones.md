@@ -2,6 +2,7 @@
 title: Game of Thrones
 era: 2011–2019
 summary: HBO fantasy drama about rival families, political power, ancient threats, and the struggle for the Iron Throne.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Episodes shift among many locations and points of view, asking viewers to track 
 ## Impact / Legacy
 
 The series brought epic fantasy to mainstream prestige television on an unprecedented scale. Its production design, visual effects, music, and large battles raised expectations for television spectacle. The final season was commercially enormous but sharply divided audiences, making the ending part of the show’s lasting cultural debate.
+
+## Why the map moves
+
+The designers first considered inserting short map sequences into the action. That interrupted the story, so they moved the geography lesson into the titles. As the camera crosses the map, buildings rise like working models. Several versions of the opening could introduce different destinations. A viewer following a large cast gets a reminder of just how far one storyline is from another. [Art of the Title interview with the designers](https://www.artofthetitle.com/title/game-of-thrones/)
 
 ## Did You Know?
 

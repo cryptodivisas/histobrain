@@ -2,6 +2,7 @@
 title: Andrew Johnson
 era: 1808–1875
 summary: 17th U.S. president who led the country after Lincoln’s assassination and became the first president to be impeached.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Lincoln chose Johnson as vice president in 1864 to show national unity during wa
 ## Impeachment and Historical Reputation
 
 Johnson vetoed major Reconstruction legislation, including civil rights measures, though Congress overrode some of his vetoes. Conflict peaked when he violated the Tenure of Office Act by trying to remove Secretary of War Edwin Stanton. The House of Representatives impeached him in 1868, making him the first U.S. president to face impeachment. He avoided removal by a single Senate vote. Today, historians generally rank Johnson poorly because his policies undermined efforts to build a more just postwar South.
+
+## Why a majority was not enough
+
+The House vote to impeach brought accusations to the Senate for trial. It did not remove the president. With 54 senators voting, conviction required 36 votes. The 35 votes in favor on each of three tested articles represented a clear majority, but they fell one short of the constitutional threshold. The Senate adjourned without deciding the remaining articles. [U.S. Senate history of the trial](https://www.senate.gov/about/powers-procedures/impeachment/impeachment-johnson.htm)
 
 ## Did You Know?
 

@@ -2,6 +2,7 @@
 title: Pantheon
 era: c. 113–125 AD
 summary: Ancient Roman temple in Rome famed for its vast dome, oculus, and extraordinary preservation across nearly two millennia.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ The Pantheon’s greatest architectural achievement is its enormous concrete dom
 ## Legacy
 
 The Pantheon has influenced countless buildings, from Renaissance churches to modern civic structures. Architects have long admired its proportions, materials, and structural genius. It also serves as a burial place for notable figures, including the artist Raphael. Today, it stands as a rare bridge between ancient Rome and the living city around it.
+
+## A sphere inside a cylinder
+
+Imagine continuing the curve of the dome downward through the walls. The lowest point of that imaginary sphere would touch the floor. The distance from the pavement to the oculus is just over 43 meters, almost exactly the diameter of the rotunda. That simple comparison explains why the room feels so balanced despite the scale of its roof. [Rome’s guide to the Pantheon](https://www.turismoroma.it/en/places/pantheon)
 
 ## Did You Know?
 

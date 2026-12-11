@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
 import { SiteFooter } from "@/components/SiteFooter";
+import { PageHeader } from "@/components/PageHeader";
 import {
   canonicalTopicSlug,
   getAllTopicSlugs,
@@ -104,22 +105,7 @@ export default async function TopicPage({
         />
       )}
       <div className="w-full max-w-3xl flex flex-col gap-6">
-        <header className="flex items-center justify-between">
-          <Link
-            href="/"
-            className="glitch-text text-[var(--hb-accent)] text-lg sm:text-2xl tracking-widest cursor-pointer"
-            style={hf}
-          >
-            HISTORY_BRAIN
-          </Link>
-          <Link
-            href="/topics"
-            className="border-2 border-[var(--hb-border)] hover:border-[var(--hb-accent)] text-[var(--hb-accent)] px-3 py-2 transition-colors cursor-pointer text-xs"
-            style={hf}
-          >
-            &lt; TOPICS
-          </Link>
-        </header>
+        <PageHeader backToTopics />
 
         <div className="w-full h-1 bg-linear-to-r from-transparent via-[var(--hb-accent)] to-transparent opacity-60" />
 

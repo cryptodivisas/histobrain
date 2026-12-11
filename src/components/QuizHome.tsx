@@ -13,9 +13,10 @@ import SettingsModal from "@/components/SettingsModal";
 import GameplayPreview from "@/components/GameplayPreview";
 import ChallengePreview from "@/components/ChallengePreview";
 import QuestionBatchAnnouncement from "@/components/QuestionBatchAnnouncement";
+import Brainy from "@/components/Brainy";
 import { ShareScoreButton } from "@/components/ShareScoreButton";
 import type { SharePayload } from "@/lib/share";
-import { initSound, sfx, isMuted, toggleMute } from "@/lib/sounds";
+import { sfx, toggleMute, useMuted } from "@/lib/sounds";
 import {
   mulberry32,
   seededShuffle,
@@ -123,12 +124,7 @@ function takeUniqueAnswers(questions: Question[], count: number): Question[] {
   return selected;
 }
 
-function buildClassicSession(): Question[] {
-  return takeUniqueAnswers(
-    shuffleArray(questionsData as Question[]),
-    CLASSIC_QUESTIONS
-  );
-}
+const latestQuestions = questionsData.filter((q) => q.bankVersion === "topic-bank-v5") as Question[];
 
 function buildCategorySession(cat: Category): Question[] {
   const pool = (questionsData as Question[]).filter(
@@ -181,7 +177,7 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
   const [options, setOptions] = useState<Option[]>([]);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [revealed, setRevealed] = useState(false);
-  const [muted, setMutedState] = useState(false);
+  const muted = useMuted();
   const [shake, setShake] = useState<null | "hit" | "miss">(null);
   const [shareCopied, setShareCopied] = useState(false);
 
@@ -252,10 +248,10 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
 
   // ---------- Mode launchers ----------
 
-  const startClassic = useCallback(() => {
+  const startClassic = useCallback((pool: Question[] = questionsData as Question[]) => {
     sfx.click();
     setMode("classic");
-    const qs = buildClassicSession();
+    const qs = takeUniqueAnswers(shuffleArray(pool), CLASSIC_QUESTIONS);
     setQuestions(qs);
     setDailyOptions(null);
     setCurrentIndex(0);
@@ -337,12 +333,10 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
   // ---------- Mount ----------
 
   useEffect(() => {
-    initSound();
     const loadedSettings = loadSettings();
     applyTheme(loadedSettings.theme);
 
     window.setTimeout(() => {
-      setMutedState(isMuted());
       setProfile(loadProfile());
       setSettings(loadedSettings);
     }, 0);
@@ -572,9 +566,7 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
   };
 
   const onToggleMute = useCallback(() => {
-    const m = toggleMute();
-    setMutedState(m);
-    if (!m) sfx.click();
+    if (!toggleMute()) sfx.click();
   }, []);
 
   // ---------- Settings handlers ----------
@@ -609,7 +601,7 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
     const handler = (e: KeyboardEvent) => {
       if (e.repeat) return;
       const target = e.target as HTMLElement | null;
-      if (target?.closest("button, a, input, summary")) return;
+      if (target?.closest("button, a, input, summary, dialog")) return;
       const k = e.key.toLowerCase();
       if (k === "m") {
         onToggleMute();
@@ -723,7 +715,7 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
       <HomeStructuredData />
       <QuestionBatchAnnouncement
         enabled={gameState === "menu" && !settingsOpen}
-        onPlay={startClassic}
+        onPlay={() => startClassic(latestQuestions)}
         onCategories={() => setGameState("category-select")}
       />
       <AchievementToast queue={achievementQueue} onDismiss={dismissToast} />
@@ -754,6 +746,15 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
             HISTORY_BRAIN
           </button>
           <div className="flex w-full flex-wrap items-center justify-end gap-2 sm:w-auto sm:gap-5 text-[var(--hb-text)]">
+            {gameState === "menu" && !settingsOpen && (
+              <Brainy reduceMotion={settings.reduceMotion} onPlay={(choice) => {
+                if (choice === "classic") startClassic();
+                else if (choice === "latest") startClassic(latestQuestions);
+                else if (choice === "daily") startDaily();
+                else if (choice === "endless") startEndless();
+                else startCategory(choice);
+              }} />
+            )}
             {(gameState === "playing" || gameState === "answered") && (
               <>
                 <div className="flex flex-col items-end">
@@ -848,7 +849,7 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
                 more.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-                <button onClick={startClassic} className="pixel-btn">
+                <button onClick={() => startClassic()} className="pixel-btn">
                   &gt; Play Classic Free
                 </button>
                 <button
@@ -897,7 +898,7 @@ export default function QuizHome({ topicSlugs }: { topicSlugs: string[] }) {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-5 w-full">
               <ModeCard
-                onClick={startClassic}
+                onClick={() => startClassic()}
                 color="var(--hb-accent)"
                 label="> CLASSIC"
                 desc="5 random questions from the full archive. Build combos for massive scores."

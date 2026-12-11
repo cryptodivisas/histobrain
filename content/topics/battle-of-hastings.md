@@ -2,6 +2,7 @@
 title: Battle of Hastings
 era: 1066
 summary: The Battle of Hastings in 1066 gave William of Normandy victory over Harold II and transformed England’s monarchy, landholding, and culture.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -33,6 +34,10 @@ The Battle of Hastings had lasting consequences for England. William was crowned
 The conquest also transformed English government, military organization, architecture, and language. Castles spread rapidly across the country as tools of control. Norman French became the language of the ruling class, influencing English vocabulary for centuries. The Domesday Book, commissioned in 1085, reflected the Normans’ drive to measure and manage their new kingdom.
 
 For historians, the battle remains a turning point: not simply a change of king, but a deep political and cultural shift that shaped medieval England.
+
+## A place name that can mislead
+
+Start with a map of East Sussex. Hastings is on the coast, while the traditional battlefield lies several miles inland at the town now called Battle. The abbey William founded there helped preserve the connection between the landscape and the fighting. Medieval accounts support the broad location more securely than the precise spot where any individual fell. [English Heritage on the battlefield location](https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/battle-of-hastings-location)
 
 ## Did You Know?
 

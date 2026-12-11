@@ -2,6 +2,7 @@
 title: The Crown
 era: 2016–2023
 summary: Historical drama portraying Queen Elizabeth II’s reign through political crises, family relationships, duty, and public image.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -27,9 +28,12 @@ Each season covers a historical period, and the principal cast changes roughly e
 
 The series became one of Netflix’s most prominent prestige dramas and renewed public discussion of twentieth-century British history. Its performances and design received major awards. It also prompted debate about historical accuracy because viewers may read dramatized private scenes as established fact.
 
+## A handover every two seasons
+
+Claire Foy plays Elizabeth II in the first two seasons, Olivia Colman in the next two and Imelda Staunton in the last two. To see how the performances connect, compare the weekly meetings with prime ministers. The furniture and rituals change very little. The length of a pause or the tone of a question can tell us how differently each actor imagines the monarch’s confidence. [Netflix series and cast guide](https://www.netflix.com/title/80025678)
+
 ## Did You Know?
 
-- Claire Foy, Olivia Colman, and Imelda Staunton portray Elizabeth during different periods.
 - The series does not film inside the real Buckingham Palace.
 - Each cast transition signals the passage of time rather than using extensive aging makeup.
 - Many episodes place a lesser-known historical event beside a familiar royal story.

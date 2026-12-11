@@ -2,7 +2,7 @@
 title: Jaws
 era: 1975
 summary: "Compare sound, point of view, and editing in the beach sequence to understand how Jaws directs attention before the shark appears."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## What are we watching for on the beach?
@@ -16,3 +16,7 @@ In the crowded beach scene, look at the gap between the space Brody is monitorin
 ## Try listening, then looking
 
 Watch a short stretch first without audio, then with the sound restored. Mark the first moment you anticipate a threat in each viewing. If the moment changes, ask whether it was the music, the change in ambient sound, the cut, or a reaction that tipped you off. The exercise separates several kinds of suspense that can feel like one effect. At the 1976 Academy Awards, *Jaws* won for film editing, original score, and sound. Those categories line up with three of the choices worth tracking in the scene. [Academy of Motion Picture Arts and Sciences, 1976 awards](https://www.oscars.org/oscars/ceremonies/1976)
+
+## How a beach suddenly changes shape
+
+Watch the distance between Brody and the people behind him when he spots the attack. A camera moving closer would normally make his face grow larger. Zooming out at the same time counteracts that change, while the background appears to recede. This combination, called a dolly zoom, lets a perfectly ordinary beach register the shock of a man who has just seen something terrible. [American Society of Cinematographers on camera movement](https://theasc.com/article/shot-craft-camera-movement/)

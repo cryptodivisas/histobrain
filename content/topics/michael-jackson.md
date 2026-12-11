@@ -2,6 +2,7 @@
 title: Michael Jackson
 era: 1958–2009
 summary: American singer, songwriter, and dancer whose recordings, videos, and performances earned him the title King of Pop.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Jackson’s recordings blend pop, soul, funk, rock, and dance music. His vocal s
 ## Impact / Legacy
 
 Jackson helped make music videos central to pop promotion and broke important racial barriers on music television. The films for “Thriller,” “Beat It,” and “Billie Jean” influenced generations of performers. His singing, dancing, fashion, and concert spectacle remain reference points in global pop culture.
+
+## A change of direction on television
+
+When Motown 25 aired in May 1983, viewers saw Jackson reunite with his brothers and then take the stage alone for “Billie Jean.” A few seconds of footwork became the talking point. The illusion depends on a contradiction: the feet appear to walk forward as the dancer travels backward. Other performers had used related steps long before this broadcast. [Recording Academy on the Motown broadcast](https://www.grammy.com/news/michael-jackson-10-achievements-that-made-him-the-king-of-pop/)
 
 ## Did You Know?
 

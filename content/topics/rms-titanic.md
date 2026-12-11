@@ -2,6 +2,7 @@
 title: RMS Titanic
 era: April 1912
 summary: British ocean liner that sank on its maiden voyage in 1912 after striking an iceberg, killing more than 1,500 people.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ The *Titanic* left Southampton on April 10, 1912, picked up passengers in Cherbo
 ## Aftermath and Rediscovery
 
 The disaster prompted sweeping reforms. The first International Convention for the Safety of Life at Sea, held in 1914, mandated lifeboats for everyone on board, twenty-four-hour radio watches, and the creation of the International Ice Patrol to monitor Atlantic icebergs. The wreck lay undiscovered for more than seventy years until the oceanographer Robert Ballard located it in 1985, roughly 3,800 meters below the surface about 600 kilometers south of Newfoundland. The wreck is rapidly decaying — iron-eating bacteria are consuming the hull — and is protected by international treaty as a memorial.
+
+## Why search for the debris first?
+
+An intact ship would be a small target in the search area. Objects spilled during the descent could cover a much longer strip of seabed. In 1985 the team towing the camera system *Argo* used that logic to follow scattered debris. A recognizable boiler gave the researchers evidence they could compare with plans and photographs of the liner. [Woods Hole’s account of the discovery](https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1985-discovery-of-rms-titanic/)
 
 ## Did You Know?
 

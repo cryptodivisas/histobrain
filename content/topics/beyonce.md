@@ -2,7 +2,7 @@
 title: Beyoncé
 era: 1981–present
 summary: Follow Beyoncé’s shift from Destiny’s Child to solo albums where track order, film, and musical history shape what listeners hear.
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -18,6 +18,10 @@ The surprise release of *Beyoncé* in 2013 put songs and their accompanying vide
 ## A listening exercise
 
 Play the end of “Cuff It” into “Energy,” followed by “Break My Soul,” in album order. Listen for which parts of the rhythm persist while the lead vocal and instrumental textures change. Then play “Formation” on its own and again after the preceding tracks on *Lemonade*. The first exercise shows how sequencing can preserve momentum. The second shows how it can change the meaning a listener hears in a song.
+
+## Building a homecoming at a festival
+
+University homecomings bring former students back to campus. At Coachella in 2018, Beyoncé borrowed the visual language of historically Black colleges and universities, down to the band arrayed on steep risers. In Homecoming, an outfit can change color in the middle of a movement. The edit jumps between weekends and shows just how precisely the performers repeated the choreography. [Netflix on the making of Homecoming](https://www.netflix.com/tudum/articles/beyonce-homecoming-documentary)
 
 ## Sources
 

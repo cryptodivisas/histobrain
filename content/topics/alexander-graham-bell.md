@@ -2,6 +2,7 @@
 title: Alexander Graham Bell
 era: 1847–1922
 summary: Inventor credited with developing the first practical telephone and advancing communication technology worldwide.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -26,9 +27,13 @@ Bell also worked on projects related to sound recording, aviation, and hydrofoil
 
 Bell’s invention of the telephone changed the world, laying the foundation for modern telecommunications. His work continues to influence how people connect and communicate today.
 
+## A conversation on a beam of light
+
+In 1880 Bell and Charles Sumner Tainter experimented with the photophone in Washington, D.C. A speaker’s voice varied the light reaching a distant receiver, which turned the changes back into sound. The demonstration showed that a wire need not connect two people talking at a distance. Clouds and shadows, however, could interrupt the conversation. [Library of Congress on the photophone](https://www.loc.gov/item/today-in-history/june-03/)
+
 ## Did You Know?
 
 - Bell made his first telephone call in 1876.  
 - He was a teacher of the deaf before becoming famous.  
 - He helped found the National Geographic Society.  
-- He never called his wife on the telephone because she was deaf.  
+- He never called his wife on the telephone because she was deaf.

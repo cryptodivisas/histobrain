@@ -2,6 +2,7 @@
 title: Atlantic Charter
 era: 1941
 summary: A 1941 joint declaration by Franklin D. Roosevelt and Winston Churchill that set out Allied war aims and postwar principles.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -33,6 +34,10 @@ The Atlantic Charter had lasting influence far beyond 1941. It helped define All
 The document is especially important in the history of the United Nations. Ideas such as collective security, economic collaboration, and peace through international organization reflected the Charter’s vision. At the same time, its promises exposed tensions between anti-imperial rhetoric and imperial practice. Nationalists in Asia, Africa, and the Middle East often cited the Charter when pressing for decolonization after the war.
 
 For historians, the Atlantic Charter marks a turning point in U.S.-British relations and in the development of modern international ideals. Though not legally binding, it became one of the defining political documents of World War II.
+
+## What the first two points promised
+
+Read the opening points together. The governments disclaimed territorial gains for themselves and opposed changes to borders against the wishes of the people concerned. One promise concerned what the two governments wanted; the other concerned whose consent mattered. Neither specified how to decide a disputed claim or enforce the result. [U.S. State Department history of the Atlantic Conference](https://history.state.gov/milestones/1937-1945/atlantic-conf)
 
 ## Did You Know?
 

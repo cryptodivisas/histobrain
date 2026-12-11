@@ -2,6 +2,7 @@
 title: Friends
 era: 1994–2004
 summary: American ensemble sitcom about six friends navigating work, relationships, and adulthood in New York City.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Most episodes balance an A-story with one or two smaller plots, allowing differe
 ## Impact / Legacy
 
 *Friends* became one of the most recognizable sitcoms of its era and remained popular through syndication and streaming. Its hairstyles, catchphrases, coffeehouse setting, and relationship plots influenced fashion and later ensemble comedies, while also attracting criticism for an idealized and limited representation of New York.
+
+## Three people and one impossible turn
+
+In “The One with the Cop,” Ross decides to get his new couch home without paying for delivery. On the stairs, each person can see only part of the problem. Ross keeps repeating a direction as if volume could change the shape of the landing. The audience has the best view of all: from outside the group, the flaw in the plan is obvious. [Architectural Digest on the couch scene](https://www.architecturaldigest.com/story/courteney-cox-friends-apartment)
 
 ## Did You Know?
 

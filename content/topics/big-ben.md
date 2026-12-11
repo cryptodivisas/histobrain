@@ -2,6 +2,7 @@
 title: Big Ben
 era: 1859–present
 summary: Nickname for the Great Bell inside the Elizabeth Tower at the Palace of Westminster, one of the most recognizable landmarks in London.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ The Great Clock has four faces, each 7 meters in diameter, with minute hands mor
 ## Legacy and Renovation
 
 The chimes of Big Ben were broadcast live on BBC Radio beginning in 1923, and they have marked New Year's Eve, royal events, and moments of national mourning ever since. The tower was renamed the Elizabeth Tower in 2012 to mark Queen Elizabeth II's Diamond Jubilee; for most of its existence it had simply been called the Clock Tower. From 2017 to 2022, the tower underwent a major renovation that replaced the clock mechanism, restored the decorative stonework and Prussian-blue paint, and upgraded worker safety. During the work the bells were mostly silent, but they have since been fully restored to operation.
+
+## How a penny changes the time
+
+A coin placed on the pendulum’s tray shifts its center of mass slightly upward. That shortens its effective length and makes the clock run a little faster. Adding one pre-decimal penny gains about 0.4 seconds per day. The change is small enough for careful adjustments without stopping the clock. [UK Parliament’s clock facts](https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/)
 
 ## Did You Know?
 

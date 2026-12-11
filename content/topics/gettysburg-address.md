@@ -2,6 +2,7 @@
 title: Gettysburg Address
 era: 1863
 summary: Abraham Lincoln’s Gettysburg Address reframed the Civil War as a test of equality, democracy, and national purpose.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -29,6 +30,10 @@ This closing phrase helped define the speech’s enduring power. It cast the Civ
 Initial reactions to the Gettysburg Address were mixed, but its reputation grew steadily over time. It is now widely viewed as a masterpiece of concise political writing and a key text in American history. The address shaped public memory of the Civil War by framing it as a struggle for a “new birth of freedom,” not merely a military contest between North and South.
 
 The speech also influenced later civil rights and democratic movements. Its emphasis on equality and national purpose has been quoted by presidents, activists, and scholars for generations. Today, the Gettysburg Address is studied in schools, carved into monuments, and remembered as a model of clear, moral leadership in a time of crisis.
+
+## Two secretaries, two manuscripts
+
+John Nicolay and John Hay both served as Lincoln’s secretaries. Their names now distinguish two of the five surviving handwritten versions. A comparison reveals small changes in punctuation and wording. A manuscript can show what its author wrote on a particular sheet, but it cannot by itself settle every question about what an audience heard. [Library of Congress manuscript guide](https://guides.loc.gov/gettysburg-address/introduction)
 
 ## Did You Know?
 

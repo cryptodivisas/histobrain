@@ -2,6 +2,7 @@
 title: Jurassic Park
 era: 1993
 summary: Steven Spielberg’s dinosaur adventure that combined animatronics and digital effects to create a landmark in modern filmmaking.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ The film begins with wonder: the first full dinosaur reveal is staged through th
 ## Impact / Legacy
 
 *Jurassic Park* proved that digital characters could share live-action space convincingly and accelerated the film industry’s adoption of CGI. It launched a major franchise and shaped public imagination about dinosaurs, even as later paleontology revised details such as skin and feathers.
+
+## Measuring a giant with a cup
+
+The tour vehicle is stopped, the rain is coming down and the children can hear a thump. Then rings spread across the water in a plastic cup. The shot tells us that something outside is heavy enough to shake the vehicle. By returning to the same ordinary object, the filmmakers let us measure the animal’s approach before we get a clear look at it. [Empire’s account of the T. rex sequence](https://www.empireonline.com/movies/features/the-28-best-dino-moments-in-the-jurassic-park-franchise/)
 
 ## Did You Know?
 

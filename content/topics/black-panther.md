@@ -2,6 +2,7 @@
 title: Black Panther
 era: 2018
 summary: Marvel superhero film that introduced audiences to Wakanda through a conflict over leadership, isolation, identity, and responsibility.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ The plot mirrors T’Challa and Killmonger as two heirs shaped by different expe
 ## Impact / Legacy
 
 *Black Panther* became a major commercial and cultural event, especially for its predominantly Black cast and Afro-futurist worldbuilding. It expanded expectations for representation in blockbuster filmmaking and won Academy Awards for costume design, production design, and original score.
+
+## Where the guards got their red
+
+Costume designer Ruth E. Carter faced an unusual problem: how should an audience recognize different communities in a country that exists only on screen? For the Dora Milaje, Wakanda’s royal guards, she drew on the red of a mixture of ochre and fat that Himba women apply to their skin and hair. In a crowded shot, that color immediately identifies the guards as a group. [Smithsonian on Carter’s costume research](https://www.smithsonianmag.com/smithsonian-institution/new-director-smithsonians-african-art-museum-reflects-look-and-fashion-emblack-pantherem-180968212/)
 
 ## Did You Know?
 

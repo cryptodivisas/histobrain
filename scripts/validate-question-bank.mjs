@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import matter from "gray-matter";
 
 const ROOT = process.cwd();
 const questions = JSON.parse(
@@ -91,6 +92,34 @@ questions.forEach((question, index) => {
     }
   }
 });
+
+// Learn More derives its URL from the answer name, not the source field.
+// Check that both paths lead to the same full article for the editorial batch.
+const batch = questions.filter((q) => q.bankVersion === "topic-bank-v5");
+const topics = new Set();
+for (const question of batch) {
+  const slug = slugify(question.name);
+  if (topics.has(slug)) errors.push(`Repeated v5 answer: ${slug}`);
+  topics.add(slug);
+  if (question.source !== `/topics/${slug}`) errors.push(`Mismatched article: ${slug}`);
+  const options = [question, ...(question.wrong_options ?? [])];
+  if (new Set(options.map((choice) => choice.image)).size !== 3) {
+    errors.push(`Repeated choice image: ${slug}`);
+  }
+  const file = path.join(ROOT, "content", "topics", `${slug}.md`);
+  if (!fs.existsSync(file)) continue; // Missing sources reported above.
+  const { data, content } = matter.read(file);
+  if (!data.title || !data.summary || content.trim().split(/\s+/).length < 300 ||
+      !/\]\(https:\/\//.test(content) || (content.match(/^## /gm) ?? []).length < 3) {
+    errors.push(`Incomplete v5 article: ${slug} (check metadata, length, sections and sources)`);
+  }
+}
+for (const category of categories) {
+  const entries = batch.filter((q) => q.category === category);
+  if (entries.length !== 10 || !["easy", "medium", "hard"].every(
+    (level) => entries.some((q) => q.difficulty === level)
+  )) errors.push(`Expected 10 v5 questions covering all difficulties in ${category}`);
+}
 
 if (questions.length < 1000) {
   errors.push(`Bank contains ${questions.length} questions; minimum is 1000`);

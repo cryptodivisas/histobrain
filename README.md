@@ -80,7 +80,7 @@ npm run dev -- --webpack
 | `npm run build` | Optimized hybrid production build |
 | `npm run start` | Serve the production build |
 | `npm run lint` | ESLint |
-| `npm run expand:questions` | Rebuild the latest balanced question batch from the existing bank and topic articles. |
+| `npm run expand:questions` | Rebuild the legacy v4 batch only. The v5 questions are hand-written in `src/data/questions.json`. |
 | `npm run validate:questions` | Verify distribution, required fields, unique clues, sources, wrong options, and local images. |
 | `npm run normalize:topics` | Clean up hand-written Markdown in `content/topics/` — fixes bullet spacing, adds `##` heading prefixes. Safe to re-run. |
 

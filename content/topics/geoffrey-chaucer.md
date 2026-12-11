@@ -2,6 +2,7 @@
 title: Geoffrey Chaucer
 era: c. 1343–1400
 summary: Medieval English poet, author of The Canterbury Tales, and a foundational figure in English literature.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -20,6 +21,10 @@ Chaucer wrote in several genres before undertaking his most ambitious project. H
 ## Language and Legacy
 
 Chaucer wrote in Middle English at a moment when the language was still consolidating itself after centuries of Norman French rule over England's elites. By choosing vernacular English rather than Latin or French, he helped shape the literary direction the language would take. *The Canterbury Tales* also reveals a sharp eye for social observation and an unusually human sense of humor for a medieval writer. Chaucer died in 1400 and was buried in Westminster Abbey in what later became known as Poets' Corner, beginning a tradition of interring English literary giants there. His influence runs through Shakespeare, Spenser, and Dryden, and his work remains a cornerstone of English literature curricula worldwide.
+
+## A contest too large to finish
+
+The host proposes two stories from each pilgrim on the way out and two more on the way back. With roughly thirty participants that would amount to about 120 performances. The surviving collection contains 24 tales, including fragments. Interjections and arguments between tellers let us hear the traveling company even when the contest itself never reaches a verdict. [Poetry Foundation biography and guide](https://www.poetryfoundation.org/poets/geoffrey-chaucer)
 
 ## Did You Know?
 

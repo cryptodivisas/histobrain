@@ -2,6 +2,7 @@
 title: Stonehenge
 era: c. 3000–2000 BCE
 summary: Prehistoric stone circle in southern England, one of the most famous monuments in the world and a Neolithic engineering mystery.
+updatedAt: "2026-12-10"
 ---
 
 
@@ -21,6 +22,10 @@ Stonehenge is carefully aligned with the movement of the sun. On the summer sols
 ## Legacy
 
 Stonehenge has been studied, mythologized, and protected for centuries. In earlier eras it was attributed to the Romans, the Druids, or even giants; today it is recognized as the work of Neolithic farming communities using sophisticated surveying and engineering methods. It was designated a UNESCO World Heritage Site in 1986 along with nearby Avebury. Each year more than a million visitors travel to see the stones, and tens of thousands gather at sunrise on the summer solstice, continuing a tradition that may stretch back more than four thousand years.
+
+## Tracing the building stones
+
+The relative size of each stone can be misleading. Most of the massive sarsens have a likely source at West Woods in Wiltshire, while many smaller bluestones came from the Preseli Hills in southwest Wales. Matching the geology narrows the possible starting points. It does not tell us exactly how people transported each load. [English Heritage on building Stonehenge](https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/)
 
 ## Did You Know?
 

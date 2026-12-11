@@ -2,6 +2,7 @@
 title: Aretha Franklin
 era: 1942–2018
 summary: American vocalist and pianist whose gospel-rooted power and expressive phrasing earned her the title Queen of Soul.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ Franklin used melisma, call-and-response, improvised runs, and forceful rhythmic
 ## Impact / Legacy
 
 Her 1967 version of Otis Redding’s “Respect” became associated with civil rights, women’s empowerment, and personal dignity. Franklin set a benchmark for popular singing and influenced soul, rock, gospel, R&B, and contemporary pop vocalists.
+
+## Listening to the congregation
+
+On January 13 and 14, 1972, Franklin recorded Amazing Grace at New Temple Missionary Baptist Church in Los Angeles. Listen for the extra voices between her phrases. Besides the Southern California Community Choir, people in the congregation call back to her. A studio engineer might have isolated the soloist. Here the exchanges give the listener a place in the room. [Rhino’s complete recording credits](https://www.rhino.com/product/amazing-grace-the-complete-recordings)
 
 ## Did You Know?
 

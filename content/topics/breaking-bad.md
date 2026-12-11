@@ -2,6 +2,7 @@
 title: Breaking Bad
 era: 2008–2013
 summary: American crime drama tracing Walter White’s transformation from chemistry teacher to violent drug kingpin.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -26,6 +27,10 @@ The series uses serialized cause and effect, allowing small decisions to produce
 ## Impact / Legacy
 
 *Breaking Bad* became a defining example of television’s antihero drama and is praised for visual storytelling, performance, pacing, and long-form character development. It also produced the prequel-sequel series *Better Call Saul* and the follow-up film *El Camino*.
+
+## The pizza that landed too well
+
+Walter brings dinner to the house hoping for a family meal. Turned away, he hurls the pizza and it lands, intact, on the garage roof. Cranston managed the throw on his first take. The joke lasts longer than his outburst: the next person arriving at the house can see the evidence, even if Walt would prefer to put the incident behind him. [TIME on the pizza scene](https://time.com/5695599/breaking-bad-pizza-scene-evolution/)
 
 ## Did You Know?
 

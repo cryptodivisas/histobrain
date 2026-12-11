@@ -2,6 +2,7 @@
 title: French Revolution
 era: 1789–1799
 summary: A decade of upheaval in France that toppled the monarchy, reshaped politics, and influenced modern revolutions worldwide.
+updatedAt: "2026-12-10"
 ---
 
 ## Overview
@@ -29,6 +30,10 @@ The Revolution grew more radical in the following years. In 1792, the monarchy w
 By 1799, the Revolution had entered another phase of instability. That year, Napoleon Bonaparte seized power in a coup, effectively ending the Revolution’s most turbulent period. Even so, its effects were lasting. Feudal privileges were abolished, the authority of the Catholic Church was reduced, and the principle of equal citizenship gained stronger legal footing.
 
 The French Revolution also had a broad international legacy. It inspired reformers, nationalists, and revolutionaries in Europe, Latin America, and elsewhere. At the same time, it showed how movements for liberty could descend into political violence. Historians continue to debate its meaning, but its central importance is clear: the French Revolution helped define modern politics by linking government to the will of the people rather than the divine right of kings.
+
+## An improvised meeting room
+
+On June 20, 1789, deputies arrived to find their usual hall unavailable. A nearby indoor tennis court provided enough space to assemble. Their pledge to stay together until the kingdom had a constitution asserted that the assembly could continue its work even without access to a royal meeting room. This confrontation came before the better-known events of July 14. [Palace of Versailles on the Tennis Court Oath](https://en.chateauversailles.fr/discover/estate/royal-tennis-court)
 
 ## Did You Know?
 

@@ -2,7 +2,7 @@
 title: Raphael
 era: 1483–1520
 summary: "Compare Raphael’s School of Athens with the Alba Madonna to see how he builds order in a large fresco and a small circle."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-10"
 ---
 
 ## How does Raphael make a crowded scene readable?
@@ -15,4 +15,4 @@ In *The School of Athens*, arches and floor lines give a viewer a route to Plato
 
 ## Try the same exercise with a round painting
 
-In the *Alba Madonna*, Mary, Jesus, and the young John the Baptist gather around a small cross. Find the cross and follow the directions of their attention. The circle has no corners to guide you back toward the middle. The figures’ poses and their shared focus do that work instead. Compare that with the two philosophers in the fresco. One composition draws your eye along an architectural axis. The other brings it back through the relationships among three bodies. [National Gallery of Art, The Alba Madonna](https://www.nga.gov/artworks/26-alba-madonna)
+In the *Alba Madonna*, Mary, Jesus, and the young John the Baptist gather around a small cross. Find the cross and follow the directions of their attention. The circle has no corners to guide you back toward the middle. The figures’ poses and their shared focus do that work instead. Compare that with the two philosophers in the fresco. One composition draws your eye along an architectural axis. The other brings it back through the relationships among three bodies. Trace the direction of each gaze with a finger and see where the lines meet. [National Gallery of Art, The Alba Madonna](https://www.nga.gov/artworks/26-alba-madonna)
